@@ -1,0 +1,280 @@
+% Build: get acl.sty and acl_natbib.bst from https://github.com/acl-org/acl-style-files, then
+%   latexmk -pdf main.tex      (or: tectonic main.tex)
+% For anonymous review, build review.tex instead.
+\documentclass[11pt]{article}
+\ifdefined\forreview\usepackage[review]{acl}\else\usepackage[preprint]{acl}\fi
+\usepackage{iftex}
+\ifpdftex
+  \usepackage[T1]{fontenc}
+  \usepackage{times}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,Scale=0.85]
+\fi
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\newcommand{\ttwo}{T$^2$-RAGBench}
+\newcommand{\repo}{https://github.com/lamenting-hawthorn/finance-engine}
+
+\title{The Right Page Is Not Enough:\\Open-Model Question Answering over Company Filings}
+\providecommand{\authorname}{lamenting-hawthorn}
+\author{\authorname \\ Independent researcher \\ \url{\repo}}
+
+\hypersetup{pdftitle={The Right Page Is Not Enough: Open-Model Question Answering over Company Filings},pdfauthor={\ifdefined\forreview Anonymous\else\authorname\fi}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Ask a language model how much a company's revenue grew and it will often tell you, whether or not it has seen the
+right page. We describe a small open system for such questions that splits the work three ways: a lexical search with no
+neural model finds the page, an open-weight model picks the figures and writes a formula, and ordinary code does the
+arithmetic. On all 23,088 questions of \ttwo{} it reaches 80.9\% Number Match, against 76.8\% for the best system on
+the public leaderboard; the figure is our own and awaits confirmation by the organisers. The more useful result is
+where the remaining errors lie. In 93\% of the misses the correct page was already in front of the model. A neural
+re-ranker improves the ranking of pages by 2.3 points and the answers by only 0.4. On FinanceBench, where the system
+must search complete filings, the picture is reversed: it answers half the questions, and mostly fails because it never
+finds the page. The two benchmarks reward different skills, and a high score on one says little about the other.
+\end{abstract}
+
+\section{Introduction}
+
+Company filings are dull, long and full of numbers that look alike. The revenue table in a 2018 annual report is nearly
+the same as the one in the 2019 report, down to the wording of the rows; often one column is literally repeated. A
+person who wants to know how fast revenue grew has to open the right report, find the right row, read across to the
+right year and then divide. None of these steps is difficult. Getting all of them right, every time, is.
+
+Language models make this harder to audit. When a retrieval-augmented system \citep{lewis2020rag} gives a wrong answer
+to a question about history, a reader may notice. When it says 13.2\% and the truth is 11.8\%, nobody does.
+
+We wanted a system whose mistakes could be traced, and that anyone could run on hardware of their own. That led to
+three decisions. Search should be made of parts we can name. The language model should read, but not calculate.
+And every figure in an answer should point to the page it came from.
+
+This paper describes the system and what we learned from testing it. We report:
+
+\begin{itemize}\itemsep0pt
+\item a complete run on \ttwo{} \citep{strich2026t2}, scored with the organisers' metric, using open-weight models only;
+\item a breakdown of the errors, which shows that search is close to solved on this benchmark and reading is not;
+\item a second test on FinanceBench \citep{islam2023financebench}, where the same design does far worse, and why.
+\end{itemize}
+
+\ifdefined\forreview Code, prompts and every prediction will be released with the paper.\else Code, prompts and
+every prediction are public.\fi
+
+\section{Background}
+
+\ttwo{} takes questions from FinQA \citep{chen2021finqa}, ConvFinQA \citep{chen2022convfinqa} and TAT-DQA
+\citep{zhu2022tatdqa} and rewrites them so that they make sense without the page beside them. The system must first find
+the page among several thousand. Of the retrieval methods its authors tried, a hybrid of BM25 and dense vectors did
+best, and still left a gap of almost 30 points to a model that is simply handed the right page.
+
+Letting a model write a program and a machine execute it is an established idea
+\citep{gao2022pal,chen2022pot}. We use a deliberately poor version of it: the model writes one formula, not a program,
+over figures it has to quote.
+
+\section{System}
+
+\paragraph{Search.} The engine first looks for a company name or ticker in the question. If it finds one, only that
+company's pages remain. Each remaining page then receives a weighted sum of thirteen signals. Some are standard: BM25
+over words and over word pairs, and the share of the question's words that occur on the page. Others reflect how filings
+are laid out: the best single row or sentence, how well a row name matches, whether the years in the question appear in
+the table heading, and whether the report was published in, or just after, the last year mentioned. There are no
+embeddings and there is no vector index. The weights are fitted by maximising the softmax likelihood of the right page
+on development questions, with the three datasets counted equally.
+
+\paragraph{Re-ranking.} A softmax over the twenty best scores gives the leading page a share. When that share is below
+0.90 we ask Qwen3-Reranker-4B \citep{zhang2025qwen3} to score the first ten pages, and order them by
+$\log p_{\text{search}} + 0.46\, s_{\text{rerank}}$. The weight was fitted on development questions. The re-ranker is
+called for 47\% of the benchmark.
+
+\paragraph{Reading.} Inkling 2 Mini,\footnote{\url{https://huggingface.co/thinkingmachines/Inkling-2-Mini}} served with vLLM \citep{kwon2023vllm} at low reasoning effort and temperature 0,
+sees the first five pages. It returns a small JSON object: each figure exactly as printed, with its page, row and
+period; a formula over those figures; and a unit. It may also say that the answer is not there. The prompt contains
+general advice on reading filings and no examples from any benchmark.
+
+\paragraph{Calculation.} A small evaluator works out the formula. It accepts arithmetic, comparisons and a handful of
+functions, and nothing else. It also knows the habits of accountants, such as writing a loss as (1,234).
+
+\section{Evaluation}
+
+\paragraph{Metrics.} \emph{Number Match} accepts an answer within 1\% of the reference, ignoring its sign and any power
+of ten. \emph{MRR@3} rewards placing the right page first, second or third. Totals are weighted by the number of
+questions. An empty answer is wrong.
+
+\paragraph{What we tuned on.} This matters more than usual. The leaderboard scores all of \ttwo{}, and 20,797 of its
+23,088 questions (90.1\%) come from the public training and development splits of the source datasets. We used that
+material: 10,652 questions to fit the search weights, and development examples to refine the prompt. We trained no
+model. The remaining 2,291 questions belong to explicit test splits and were never used for tuning, so we report them
+separately.
+
+\paragraph{Protocol.} An earlier full run without the re-ranker had scored 80.50\%. Before starting the final one we
+wrote down its settings, and committed to submitting it whether it came out higher or lower. Search, re-ranking and all
+answers were then produced from scratch, once.
+
+\section{Results}
+
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lccccc}
+\toprule
+System & FinQA & ConvFinQA & TAT-DQA & All (NM) & All (MRR@3) \\
+\midrule
+This system & 77.1 & \textbf{85.9} & \textbf{82.1} & \textbf{80.9} & \textbf{89.3} \\
+\quad without re-ranker (earlier run) & 77.0 & 85.7 & 81.4 & 80.5 & 87.0 \\
+Claude Sonnet 5.5 system, first on the board & \textbf{78.1} & 84.4 & 73.5 & 76.8 & 78.8 \\
+GPT-5.4 system, second on the board & 76.1 & 80.6 & 69.9 & 73.7 & 78.4 \\
+\midrule
+QwQ-32B, given the right page & 72.4 & 85.4 & 71.1 & 72.5 & -- \\
+Llama 3.3-70B, given the right page & 79.4 & 75.8 & 69.2 & 72.3 & -- \\
+\bottomrule
+\end{tabular}
+\caption{Number Match (\%) on all 23,088 questions of \ttwo{}. Our rows are self-scored. The others were copied from the
+public leaderboard on 30 December 2026; we computed the two overall MRR@3 values from its columns. The last two rows are
+the organisers' baselines, which skip the search.}
+\label{tab:main}
+\end{table*}
+
+Table~\ref{tab:main} gives the main result. The system answers 18,671 of 23,088 questions correctly, or 80.87\%; the
+95\% interval, resampling whole companies, runs from 79.8 to 81.9. Most of the lead over the leaderboard comes from
+TAT-DQA. On FinQA the leading system is better than ours. One further system, FastMemory, reports 78.9\% on its own
+website, and 86.4\% on ConvFinQA, which is above our score there.
+
+On the 2,291 test questions the result is 80.49\%, so we see no sign that tuning on the rest inflated the total by much.
+
+The table compares whole systems. It should not be read as a comparison of language models, since each entry brings its
+own search, prompt and tools.
+
+\paragraph{A stricter reading.} Ignoring signs and powers of ten is generous: it accepts a loss reported as a profit. If
+we demand the right sign and forgive only the difference between a fraction and a percentage, our score drops to 72.2\%.
+We cannot say how far the other systems would drop.
+
+\subsection{What the search relies on}
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcc}
+\toprule
+Signals & MRR@3 & Top 5 \\
+\midrule
+All thirteen & 87.4 & 97.6 \\
+\quad weights from the other two sets & 87.1 & 97.5 \\
+\midrule
+Without years & 84.7 & 97.4 \\
+Without word pairs & 85.6 & 97.1 \\
+Without row names & 86.4 & 97.3 \\
+One other removed & 87.2--87.3 & 97.4--97.6 \\
+\midrule
+Words only (BM25) & 79.3 & 95.3 \\
+Words and years only & 82.8 & 95.9 \\
+\bottomrule
+\end{tabular}
+\caption{Search without the re-ranker, on 10,145 development questions held out from fitting. Weights are refitted for
+every row. The company filter is always on.}
+\label{tab:ablation}
+\end{table}
+
+Table~\ref{tab:ablation} removes one group of signals at a time. Years matter most overall. Without them FinQA and
+ConvFinQA lose about five points each, because once the company is known the difficulty is telling one year's report
+from the next. TAT-DQA barely notices (80.9 to 80.7) and leans on word pairs instead (80.9 to 78.1).
+The other signals overlap so much that any one of them can go.
+
+The weights carry over well. Fitted on two of the datasets and applied to the third, they lose 0.3 points. What the
+search does depend on is labels. The benchmark supplies the company and year of every page, and without them MRR@3 falls
+from about 88 to about 71 on a sample of 450 questions. Anyone who builds on this approach should treat good metadata
+as part of the system.
+
+\subsection{Where the answers are lost}
+
+The right page is among the five we show for 98.2\% of all questions. In that light the errors are striking: of 4,417
+misses, 4,122 occur with the right page in view. Better search
+cannot do much about those.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar, width=\columnwidth, height=4.6cm, bar width=20pt, ymin=0, ymax=105,
+ symbolic x coords={none,one,2--3,4 or more}, xtick=data, enlarge x limits=0.18,
+ ylabel={Number Match (\%)}, xlabel={Operations in the formula}, axis lines*=left, ytick={0,25,50,75,100},
+ nodes near coords, every node near coord/.append style={font=\small, /pgf/number format/fixed,
+ /pgf/number format/fixed zerofill, /pgf/number format/precision=1}, tick label style={font=\small}, x tick label style={text height=1.6ex, text depth=0.4ex}, label style={font=\small}]
+\addplot[fill=blue!55!black, draw=none] coordinates {(none,89.6) (one,87.5) (2--3,80.9) (4 or more,53.6)};
+\end{axis}
+\end{tikzpicture}
+\caption{Accuracy falls as the formula grows. The bars cover 5,297, 7,057, 9,101 and 718 questions that received a
+numeric answer.}
+\label{fig:ops}
+\end{figure}
+
+This explains why the re-ranker disappoints. It lifts MRR@3 from 87.0 to 89.3, yet Number Match rises by just 0.37
+points (95\% interval 0.17 to 0.57), and on the test splits it does not rise at all (1,844 correct answers with it,
+1,849 without). Moving a page from third place to first helps the metric. It does not much help a model that was going
+to read all five pages anyway.
+
+What does predict failure is the length of the calculation (Figure~\ref{fig:ops}). When the answer is a figure copied
+from the page, the system is right nine times in ten. With four or more operations it is right about half the time.
+The arithmetic itself is done by code, so what goes wrong must be the choice of figures, the plan, or in some cases the reference answer.
+Longer formulas may also simply belong to harder or less clearly worded questions, and our data cannot separate the
+two.
+
+Some of the misses are probably not the system's fault. The authors of the benchmark examined errors made with the right page
+supplied and traced roughly 6\% to faulty rewriting of the question and 5\% to unclear originals. We have not audited our
+own misses in this way, and so cannot say how close 81\% is to the ceiling.
+
+\section{A less flattering test}
+
+A benchmark of single pages is a kind one. FinanceBench asks 150 questions about real filings, as PDF documents that
+average 147 pages. We ran the lexical version of the system on it once, with nothing tuned and all 360 filings,
+53,088 pages, in a single index.
+
+It answered 76 questions correctly (50.7\%), 19 wrongly, and said ``not found'' to the other 55. Two language models
+marked the answers independently and agreed on all but two, which a third decided. GPT-4-Turbo with a shared index
+managed 19\% in the original paper, but recent systems report between 75\% and 98.7\% \citep{samuelsen2026mimirrag}. Ours
+is not competitive with them.
+
+The cause is easy to locate. All the pages needed were shown for only 49 questions, and 44 of those were answered
+correctly. The reader that limits us on \ttwo{} does well here, when it gets the chance. The search that looked almost
+solved breaks down.
+We suspect repetition: a complete filing states the same figures again and again, in summaries, notes and discussion,
+and the signals that separate one report from another do little to separate pages of the same report.
+
+At least the system tends to fail quietly. It declined to answer nearly three times as often as it answered wrongly.
+For financial work we think that is the right way round.
+
+\section{Limitations}
+
+The main score is our own and has not been confirmed. It rests largely on questions whose source data is public, and the
+open models may have met that data in training. The final run was made once; when we repeated 600 questions of the earlier
+run on another machine, 95\% of the values were identical and the number correct, 491, was the same. The FinanceBench
+sample is small (the 95\% interval is roughly 43 to 59\%), its answers were marked by models rather than people, and we
+did not record the exact versions of those models. Everything here is in English. Finally, Number Match checks a number,
+not the evidence behind it, and nobody should act on an answer without opening the page it cites.
+
+\section{Conclusion}
+
+A search made of simple, visible parts and a small open model can, by our own count, pass systems built on leading commercial
+models on \ttwo{}. We take two lessons from this. On short, well-labelled pages the effort now belongs in reading: choosing the
+right row and planning a calculation of several steps. On complete filings it still belongs in search. A benchmark
+score that does not say which of the two it measures leaves out the part a user most needs to know.
+
+\section*{Ethics and use of AI tools}
+
+The system reads public filings and handles no personal data. Its answers can be wrong and are not financial advice.
+
+AI assistants, including Anthropic's Claude, were used extensively in this work: to write code, to run and analyse the
+experiments, and to draft this text. The author is responsible for all of it. Language models also marked the
+FinanceBench answers, as described above.
+
+\bibliography{refs}
+
+\appendix
+\section{Reproducing this work}
+
+The released files hold all predictions; \texttt{bench.full check} scores them without a GPU. We
+used dataset revision \texttt{adf7fe1541ac}, Inkling 2 Mini revision \texttt{5703cc202c34} and Qwen3-Reranker-4B revision
+\texttt{22e683669bc0}. A full run takes about five hours on one 96\,GB GPU and cost us about \$17. Table~\ref{tab:ablation} and Figure~\ref{fig:ops} come from \texttt{bench.analysis}.
+
+\end{document}

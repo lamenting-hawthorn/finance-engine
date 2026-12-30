@@ -1,0 +1,22 @@
+name: Wrong answer or bug
+description: The engine gave a wrong answer, missed a page or crashed
+body:
+  - type: markdown
+    attributes:
+      value: Please do not post private or confidential documents.
+  - type: textarea
+    attributes:
+      label: What happened
+      description: The question you asked, and the answer or error you got. The `--json` output helps most.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What you expected
+      description: The right answer, with a link to the public filing and the page number if you have them.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Version and setup
+      description: Commit or release, operating system, GPU, and whether you used the re-ranker.

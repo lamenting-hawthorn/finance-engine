@@ -1,6 +1,6 @@
 # Finance engine: technical report
 
-**Version 0.1.0 · 30 December 2026**
+**Version 0.1.0 · 30 December 2026** · Shorter, as a paper: [PDF](paper/finance-engine-paper.pdf)
 
 ## Summary
 
@@ -168,8 +168,9 @@ We wrote these down before the first answer:
 | **This engine** | 77.08 | **85.95** | **82.09** | **80.87** | **89.33** |
 | This engine without re-ranker, earlier run | 77.0 | 85.7 | 81.4 | 80.50 | 87.00 |
 | Claude Sonnet 5.5 system, first on the board | **78.1** | 84.4 | 73.5 | 76.8 | 78.8 |
-| GPT-5.4 system, second on the board | 76.1 | 80.6 | 69.9 | 73.7 | |
+| GPT-5.4 system, second on the board | 76.1 | 80.6 | 69.9 | 73.7 | 78.4 |
 
+- The board gives MRR@3 per dataset. We computed the two overall values from those.
 - 18,671 of 23,088 answers match. 915 are empty. No request crashed.
 - The 95% range is 79.8 to 81.9, from resampling companies.
 - On FinQA, the first system on the board is better than ours.
@@ -207,9 +208,35 @@ Of 4,417 misses, 4,122 (93%) happened although the right page was shown. On this
 little; reading and interpreting the question is what limits the score. Some misses may be errors in the reference
 answers. We have not audited those, so we make no claim about how many.
 
-### 5.5 Dependence on labels
+Accuracy also falls as the formula gets longer:
 
-The benchmark gives company and year for each page. Without them, our MRR@3 falls from about 88 to about 71 on 450
+| Operations in the formula | Questions | NM |
+|---|---|---|
+| None, the figure is on the page | 5,297 | 89.6 |
+| One | 7,057 | 87.5 |
+| Two or three | 9,101 | 80.9 |
+| Four or more | 718 | 53.6 |
+
+Longer formulas may also belong to harder or less clear questions. This table does not separate the two.
+
+### 5.5 What the search relies on
+
+We removed one group of signals at a time, fitted the weights again on one half of the development pages, and scored
+the 10,145 questions of the other half. The re-ranker was off and the company filter was on.
+
+| Signals | MRR@3 | Right page in the first five |
+|---|---|---|
+| All 13 | 87.4 | 97.6 |
+| All 13, weights fitted on the other two datasets | 87.1 | 97.5 |
+| Without years | 84.7 | 97.4 |
+| Without word pairs | 85.6 | 97.1 |
+| Without row names | 86.4 | 97.3 |
+| Words only (BM25) | 79.3 | 95.3 |
+
+Any one of the other signals can go at a cost of 0.2 points or less. The full table is in
+[`results/analysis.json`](results/analysis.json), made by `bench/analysis.py`.
+
+**Labels.** The benchmark gives company and year for each page. Without them, our MRR@3 falls from about 88 to about 71 on 450
 tuning questions. Good labels matter as much for real use.
 
 ### 5.6 Repeatability

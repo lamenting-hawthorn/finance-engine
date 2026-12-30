@@ -2,3 +2,5 @@
 .venv/
 __pycache__/
 *.pyc
+paper/acl.sty
+paper/acl_natbib.bst

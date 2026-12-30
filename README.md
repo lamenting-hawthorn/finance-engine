@@ -1,5 +1,9 @@
 # Finance engine
 
+[![Release](https://img.shields.io/github/v/release/lamenting-hawthorn/finance-engine)](https://github.com/lamenting-hawthorn/finance-engine/releases)
+[![Licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-blue)](LICENSE)
+![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)
+
 Ask a question about company filings. The engine finds the right page, takes the figures from it,
 does the calculation in code and shows where every figure came from.
 
@@ -17,7 +21,7 @@ It scores **80.87% Number Match** on all 23,088 questions of T²-RAGBench. The h
 76.8% on 30 December 2026. This is our own run, and the organisers have not confirmed it yet. On FinanceBench, with
 whole PDF filings, it gets 50.7%, so search in long filings still needs work.
 
-**[Technical report](REPORT.md)** (method, results, limits) · [Evaluation notes](EVALUATION.md) (every test in detail)
+**[Paper](paper/finance-engine-paper.pdf)** (short) · **[Technical report](REPORT.md)** (method, results, limits) · [Evaluation notes](EVALUATION.md) (every test in detail)
 · [Predictions](results/t2ragbench)
 
 <img src="docs/t2ragbench-scores.png" width="480" alt="Number Match on T²-RAGBench: this engine 80.9, Claude Sonnet 5.5 system 76.8, GPT-5.4 system 73.7, QwQ-32B baseline 41.7. Self-scored, unconfirmed.">
@@ -170,6 +174,10 @@ those of the earlier run in `results/t2ragbench-lexical`.
 
 If you use this work, please cite it with the details in [`CITATION.cff`](CITATION.cff) (GitHub: "Cite this repository").
 Please also cite [T²-RAGBench](https://aclanthology.org/2026.eacl-long.8/) if you use its results.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Wrong answers with a link to the public filing are the most useful reports.
 
 ## Licence
 

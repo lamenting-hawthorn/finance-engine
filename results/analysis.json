@@ -1,0 +1,228 @@
+{
+ "search": {
+  "questions": 10145,
+  "table": {
+   "all signals": {
+    "FinQA": 93.7,
+    "ConvFinQA": 93.2,
+    "TAT-DQA": 80.9,
+    "MRR@3": 87.4,
+    "top 5": 97.6
+   },
+   "weights from the other two sets": {
+    "FinQA": 93.5,
+    "ConvFinQA": 93.1,
+    "TAT-DQA": 80.6,
+    "MRR@3": 87.1,
+    "top 5": 97.5
+   },
+   "without words": {
+    "FinQA": 93.7,
+    "ConvFinQA": 92.9,
+    "TAT-DQA": 80.8,
+    "MRR@3": 87.3,
+    "top 5": 97.6
+   },
+   "without pairs": {
+    "FinQA": 92.9,
+    "ConvFinQA": 92.6,
+    "TAT-DQA": 78.1,
+    "MRR@3": 85.6,
+    "top 5": 97.1
+   },
+   "without line": {
+    "FinQA": 93.5,
+    "ConvFinQA": 92.9,
+    "TAT-DQA": 80.9,
+    "MRR@3": 87.2,
+    "top 5": 97.5
+   },
+   "without row names": {
+    "FinQA": 93.3,
+    "ConvFinQA": 92.5,
+    "TAT-DQA": 79.6,
+    "MRR@3": 86.4,
+    "top 5": 97.3
+   },
+   "without cover": {
+    "FinQA": 93.5,
+    "ConvFinQA": 93.1,
+    "TAT-DQA": 80.8,
+    "MRR@3": 87.2,
+    "top 5": 97.4
+   },
+   "without years": {
+    "FinQA": 88.7,
+    "ConvFinQA": 88.5,
+    "TAT-DQA": 80.7,
+    "MRR@3": 84.7,
+    "top 5": 97.4
+   },
+   "without length": {
+    "FinQA": 93.7,
+    "ConvFinQA": 93.3,
+    "TAT-DQA": 80.5,
+    "MRR@3": 87.2,
+    "top 5": 97.5
+   },
+   "only words": {
+    "FinQA": 83.9,
+    "ConvFinQA": 84.7,
+    "TAT-DQA": 74.3,
+    "MRR@3": 79.3,
+    "top 5": 95.3
+   },
+   "only words and years": {
+    "FinQA": 90.8,
+    "ConvFinQA": 91.2,
+    "TAT-DQA": 74.4,
+    "MRR@3": 82.8,
+    "top 5": 95.9
+   }
+  }
+ },
+ "errors": {
+  "kind": {
+   "count": {
+    "questions": 520,
+    "matches": 444,
+    "share": 85.4
+   },
+   "failed": {
+    "questions": 29,
+    "matches": 0,
+    "share": 0.0
+   },
+   "not_found": {
+    "questions": 589,
+    "matches": 0,
+    "share": 0.0
+   },
+   "number": {
+    "questions": 12879,
+    "matches": 11065,
+    "share": 85.9
+   },
+   "percent": {
+    "questions": 7952,
+    "matches": 6378,
+    "share": 80.2
+   },
+   "text": {
+    "questions": 297,
+    "matches": 0,
+    "share": 0.0
+   },
+   "year": {
+    "questions": 659,
+    "matches": 643,
+    "share": 97.6
+   },
+   "yes_no": {
+    "questions": 163,
+    "matches": 141,
+    "share": 86.5
+   }
+  },
+  "no number": {
+   "page shown": {
+    "questions": 797,
+    "matches": 0,
+    "share": 0.0
+   }
+  },
+  "operations": {
+   "0": {
+    "questions": 5297,
+    "matches": 4748,
+    "share": 89.6
+   },
+   "1": {
+    "questions": 7057,
+    "matches": 6172,
+    "share": 87.5
+   },
+   "2-3": {
+    "questions": 9101,
+    "matches": 7366,
+    "share": 80.9
+   },
+   "4 or more": {
+    "questions": 718,
+    "matches": 385,
+    "share": 53.6
+   }
+  },
+  "page rank": {
+   "1": {
+    "questions": 19153,
+    "matches": 15843,
+    "share": 82.7
+   },
+   "2": {
+    "questions": 2489,
+    "matches": 2009,
+    "share": 80.7
+   },
+   "3": {
+    "questions": 684,
+    "matches": 483,
+    "share": 70.6
+   },
+   "4": {
+    "questions": 243,
+    "matches": 161,
+    "share": 66.3
+   },
+   "5": {
+    "questions": 106,
+    "matches": 57,
+    "share": 53.8
+   },
+   "not shown": {
+    "questions": 413,
+    "matches": 118,
+    "share": 28.6
+   }
+  },
+  "page shown": {
+   "ConvFinQA": {
+    "questions": 3432,
+    "matches": 2965,
+    "share": 86.4
+   },
+   "FinQA": {
+    "questions": 8240,
+    "matches": 6375,
+    "share": 77.4
+   },
+   "TAT-DQA": {
+    "questions": 11003,
+    "matches": 9213,
+    "share": 83.7
+   },
+   "not shown": {
+    "questions": 413,
+    "matches": 118,
+    "share": 28.6
+   }
+  },
+  "set": {
+   "ConvFinQA": {
+    "questions": 3458,
+    "matches": 2972,
+    "share": 85.9
+   },
+   "FinQA": {
+    "questions": 8281,
+    "matches": 6383,
+    "share": 77.1
+   },
+   "TAT-DQA": {
+    "questions": 11349,
+    "matches": 9316,
+    "share": 82.1
+   }
+  }
+ }
+}
