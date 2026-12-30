@@ -1,0 +1,590 @@
+{
+  "pages": 574,
+  "reports": 5,
+  "results": [
+    {
+      "id": "finqa_dev_62",
+      "flat": [
+        "SLB_2012.pdf, page 44",
+        "SLB_2012.pdf, page 31",
+        "SLB_2012.pdf, page 56",
+        "SLB_2012.pdf, page 55",
+        "SLB_2012.pdf, page 70"
+      ],
+      "hierarchy": [
+        "SLB_2012.pdf, page 44",
+        "SLB_2012.pdf, page 31",
+        "SLB_2012.pdf, page 56",
+        "SLB_2012.pdf, page 55",
+        "SLB_2012.pdf, page 70"
+      ],
+      "expanded": false,
+      "values": [
+        25.8529776674938,
+        25.8529776674938
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_109",
+      "flat": [
+        "TROW_2010.pdf, page 22",
+        "TROW_2010.pdf, page 31",
+        "TROW_2010.pdf, page 18",
+        "TROW_2010.pdf, page 13",
+        "TROW_2010.pdf, page 23"
+      ],
+      "hierarchy": [
+        "TROW_2010.pdf, page 22",
+        "TROW_2010.pdf, page 31",
+        "TROW_2010.pdf, page 18",
+        "TROW_2010.pdf, page 13",
+        "TROW_2010.pdf, page 40"
+      ],
+      "expanded": true,
+      "values": [
+        48.019207683073226,
+        48.0
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_123",
+      "flat": [
+        "BLK_2014.pdf, page 75",
+        "BLK_2014.pdf, page 119",
+        "BLK_2014.pdf, page 113",
+        "BLK_2014.pdf, page 53",
+        "BLK_2014.pdf, page 118"
+      ],
+      "hierarchy": [
+        "BLK_2014.pdf, page 75",
+        "BLK_2014.pdf, page 119",
+        "BLK_2014.pdf, page 113",
+        "BLK_2014.pdf, page 118",
+        "BLK_2014.pdf, page 53"
+      ],
+      "expanded": false,
+      "values": [
+        7.513163223977319,
+        7.513163223977319
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_143",
+      "flat": [
+        "MRO_2017.pdf, page 109",
+        "MRO_2017.pdf, page 107",
+        "MRO_2017.pdf, page 106",
+        "MRO_2017.pdf, page 108",
+        "MRO_2017.pdf, page 110"
+      ],
+      "hierarchy": [
+        "MRO_2017.pdf, page 109",
+        "MRO_2017.pdf, page 107",
+        "MRO_2017.pdf, page 106",
+        "MRO_2017.pdf, page 108",
+        "MRO_2017.pdf, page 111"
+      ],
+      "expanded": true,
+      "values": [
+        33.0,
+        34.0
+      ],
+      "matches": [
+        false,
+        false
+      ],
+      "proxy_hits": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_230",
+      "flat": [
+        "AWK_2013.pdf, page 86",
+        "AWK_2013.pdf, page 132",
+        "AWK_2013.pdf, page 133",
+        "AWK_2013.pdf, page 122",
+        "AWK_2013.pdf, page 66"
+      ],
+      "hierarchy": [
+        "AWK_2013.pdf, page 86",
+        "AWK_2013.pdf, page 132",
+        "AWK_2013.pdf, page 133",
+        "AWK_2013.pdf, page 122",
+        "AWK_2013.pdf, page 66"
+      ],
+      "expanded": false,
+      "values": [
+        1393.0,
+        1393.0
+      ],
+      "matches": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_297",
+      "flat": [
+        "MRO_2017.pdf, page 111",
+        "MRO_2017.pdf, page 110",
+        "MRO_2017.pdf, page 109",
+        "MRO_2017.pdf, page 107",
+        "MRO_2017.pdf, page 106"
+      ],
+      "hierarchy": [
+        "MRO_2017.pdf, page 111",
+        "MRO_2017.pdf, page 110",
+        "MRO_2017.pdf, page 109",
+        "MRO_2017.pdf, page 107",
+        "MRO_2017.pdf, page 108"
+      ],
+      "expanded": true,
+      "values": [
+        172.0,
+        172.0
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_377",
+      "flat": [
+        "MRO_2017.pdf, page 111",
+        "MRO_2017.pdf, page 110",
+        "MRO_2017.pdf, page 109",
+        "MRO_2017.pdf, page 107",
+        "MRO_2017.pdf, page 106"
+      ],
+      "hierarchy": [
+        "MRO_2017.pdf, page 111",
+        "MRO_2017.pdf, page 110",
+        "MRO_2017.pdf, page 109",
+        "MRO_2017.pdf, page 107",
+        "MRO_2017.pdf, page 108"
+      ],
+      "expanded": true,
+      "values": [
+        1333.0,
+        1333.0
+      ],
+      "matches": [
+        false,
+        false
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_385",
+      "flat": [
+        "BLK_2014.pdf, page 119",
+        "BLK_2014.pdf, page 75",
+        "BLK_2014.pdf, page 85",
+        "BLK_2014.pdf, page 113",
+        "BLK_2014.pdf, page 133"
+      ],
+      "hierarchy": [
+        "BLK_2014.pdf, page 119",
+        "BLK_2014.pdf, page 75",
+        "BLK_2014.pdf, page 85",
+        "BLK_2014.pdf, page 113",
+        "BLK_2014.pdf, page 118"
+      ],
+      "expanded": true,
+      "values": [
+        1134.0,
+        1134.0
+      ],
+      "matches": [
+        false,
+        false
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_450",
+      "flat": [
+        "AWK_2013.pdf, page 132",
+        "AWK_2013.pdf, page 86",
+        "AWK_2013.pdf, page 133",
+        "AWK_2013.pdf, page 130",
+        "AWK_2013.pdf, page 85"
+      ],
+      "hierarchy": [
+        "AWK_2013.pdf, page 132",
+        "AWK_2013.pdf, page 86",
+        "AWK_2013.pdf, page 133",
+        "AWK_2013.pdf, page 130",
+        "AWK_2013.pdf, page 85"
+      ],
+      "expanded": false,
+      "values": [
+        10.198233616656054,
+        10.198233616656054
+      ],
+      "matches": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_538",
+      "flat": [
+        "AWK_2013.pdf, page 132",
+        "AWK_2013.pdf, page 86",
+        "AWK_2013.pdf, page 133",
+        "AWK_2013.pdf, page 130",
+        "AWK_2013.pdf, page 85"
+      ],
+      "hierarchy": [
+        "AWK_2013.pdf, page 132",
+        "AWK_2013.pdf, page 86",
+        "AWK_2013.pdf, page 133",
+        "AWK_2013.pdf, page 130",
+        "AWK_2013.pdf, page 85"
+      ],
+      "expanded": false,
+      "values": [
+        10.198233616656054,
+        10.198233616656054
+      ],
+      "matches": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_564",
+      "flat": [
+        "SLB_2012.pdf, page 44",
+        "SLB_2012.pdf, page 31",
+        "SLB_2012.pdf, page 56",
+        "SLB_2012.pdf, page 70",
+        "SLB_2012.pdf, page 55"
+      ],
+      "hierarchy": [
+        "SLB_2012.pdf, page 44",
+        "SLB_2012.pdf, page 31",
+        "SLB_2012.pdf, page 56",
+        "SLB_2012.pdf, page 70",
+        "SLB_2012.pdf, page 42"
+      ],
+      "expanded": false,
+      "values": [
+        25.8529776674938,
+        25.8529776674938
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_636",
+      "flat": [
+        "TROW_2010.pdf, page 22",
+        "TROW_2010.pdf, page 21",
+        "TROW_2010.pdf, page 39",
+        "TROW_2010.pdf, page 29",
+        "TROW_2010.pdf, page 38"
+      ],
+      "hierarchy": [
+        "TROW_2010.pdf, page 22",
+        "TROW_2010.pdf, page 21",
+        "TROW_2010.pdf, page 29",
+        "TROW_2010.pdf, page 39",
+        "TROW_2010.pdf, page 41"
+      ],
+      "expanded": true,
+      "values": [
+        -3.3854166666666594,
+        3.3854166666666594
+      ],
+      "matches": [
+        false,
+        false
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_644",
+      "flat": [
+        "TROW_2010.pdf, page 22",
+        "TROW_2010.pdf, page 36",
+        "TROW_2010.pdf, page 42",
+        "TROW_2010.pdf, page 34",
+        "TROW_2010.pdf, page 19"
+      ],
+      "hierarchy": [
+        "TROW_2010.pdf, page 22",
+        "TROW_2010.pdf, page 36",
+        "TROW_2010.pdf, page 42",
+        "TROW_2010.pdf, page 19",
+        "TROW_2010.pdf, page 21"
+      ],
+      "expanded": false,
+      "values": [
+        -64.28571428571428,
+        -64.28571428571428
+      ],
+      "matches": [
+        false,
+        false
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_682",
+      "flat": [
+        "SLB_2012.pdf, page 44",
+        "SLB_2012.pdf, page 31",
+        "SLB_2012.pdf, page 56",
+        "SLB_2012.pdf, page 69",
+        "SLB_2012.pdf, page 55"
+      ],
+      "hierarchy": [
+        "SLB_2012.pdf, page 44",
+        "SLB_2012.pdf, page 31",
+        "SLB_2012.pdf, page 56",
+        "SLB_2012.pdf, page 69",
+        "SLB_2012.pdf, page 70"
+      ],
+      "expanded": true,
+      "values": [
+        0.879,
+        0.879
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_713",
+      "flat": [
+        "MRO_2017.pdf, page 111",
+        "MRO_2017.pdf, page 109",
+        "MRO_2017.pdf, page 112",
+        "MRO_2017.pdf, page 10",
+        "MRO_2017.pdf, page 107"
+      ],
+      "hierarchy": [
+        "MRO_2017.pdf, page 111",
+        "MRO_2017.pdf, page 109",
+        "MRO_2017.pdf, page 112",
+        "MRO_2017.pdf, page 107",
+        "MRO_2017.pdf, page 108"
+      ],
+      "expanded": true,
+      "values": [
+        6.0,
+        6.0
+      ],
+      "matches": [
+        false,
+        false
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_721",
+      "flat": [
+        "SLB_2012.pdf, page 44",
+        "SLB_2012.pdf, page 41",
+        "SLB_2012.pdf, page 43",
+        "SLB_2012.pdf, page 73",
+        "SLB_2012.pdf, page 68"
+      ],
+      "hierarchy": [
+        "SLB_2012.pdf, page 44",
+        "SLB_2012.pdf, page 41",
+        "SLB_2012.pdf, page 43",
+        "SLB_2012.pdf, page 54",
+        "SLB_2012.pdf, page 62"
+      ],
+      "expanded": true,
+      "values": [
+        11.475409836065577,
+        11.475409836065577
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_749",
+      "flat": [
+        "TROW_2010.pdf, page 22",
+        "TROW_2010.pdf, page 26",
+        "TROW_2010.pdf, page 37",
+        "TROW_2010.pdf, page 32",
+        "TROW_2010.pdf, page 35"
+      ],
+      "hierarchy": [
+        "TROW_2010.pdf, page 22",
+        "TROW_2010.pdf, page 26",
+        "TROW_2010.pdf, page 37",
+        "TROW_2010.pdf, page 35",
+        "TROW_2010.pdf, page 28"
+      ],
+      "expanded": true,
+      "values": [
+        56.9076923076923,
+        60.03846153846154
+      ],
+      "matches": [
+        false,
+        false
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_768",
+      "flat": [
+        "AWK_2013.pdf, page 86",
+        "AWK_2013.pdf, page 132",
+        "AWK_2013.pdf, page 133",
+        "AWK_2013.pdf, page 121",
+        "AWK_2013.pdf, page 122"
+      ],
+      "hierarchy": [
+        "AWK_2013.pdf, page 86",
+        "AWK_2013.pdf, page 132",
+        "AWK_2013.pdf, page 133",
+        "AWK_2013.pdf, page 121",
+        "AWK_2013.pdf, page 122"
+      ],
+      "expanded": false,
+      "values": [
+        9.805619655219221,
+        9.805619655219221
+      ],
+      "matches": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_829",
+      "flat": [
+        "BLK_2014.pdf, page 75",
+        "BLK_2014.pdf, page 119",
+        "BLK_2014.pdf, page 113",
+        "BLK_2014.pdf, page 130",
+        "BLK_2014.pdf, page 53"
+      ],
+      "hierarchy": [
+        "BLK_2014.pdf, page 75",
+        "BLK_2014.pdf, page 119",
+        "BLK_2014.pdf, page 113",
+        "BLK_2014.pdf, page 130",
+        "BLK_2014.pdf, page 74"
+      ],
+      "expanded": false,
+      "values": [
+        15.188335358444716,
+        15.188335358444716
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "finqa_dev_839",
+      "flat": [
+        "BLK_2014.pdf, page 75",
+        "BLK_2014.pdf, page 119",
+        "BLK_2014.pdf, page 113",
+        "BLK_2014.pdf, page 53",
+        "BLK_2014.pdf, page 71"
+      ],
+      "hierarchy": [
+        "BLK_2014.pdf, page 75",
+        "BLK_2014.pdf, page 119",
+        "BLK_2014.pdf, page 113",
+        "BLK_2014.pdf, page 53",
+        "BLK_2014.pdf, page 130"
+      ],
+      "expanded": true,
+      "values": [
+        29.36411502632645,
+        29.36411502632645
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "proxy_hits": [
+        true,
+        true
+      ]
+    }
+  ]
+}

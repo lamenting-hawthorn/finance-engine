@@ -1,0 +1,22 @@
+{
+  "SLB_2012": {
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/s/NYSE_SLB_2012.pdf",
+    "sha256": "58dc1e66acd6bf07f6401dd0269f869763de28dd084350d64b34f8961f931537"
+  },
+  "TROW_2010": {
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/t/NASDAQ_TROW_2010.pdf",
+    "sha256": "85fe1a55affd8316ef01caa0ed59bae61f5f887983d7df2e1246bea9d74684bf"
+  },
+  "BLK_2014": {
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/b/NYSE_BLK_2014.pdf",
+    "sha256": "92cdd7a52779c6a05f15ddbdaecaed079dda7d7a0842c50603ff88449625f517"
+  },
+  "MRO_2017": {
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/m/NYSE_MRO_2017.pdf",
+    "sha256": "e55cd4b5d8a39871b054223253679e8b90f37eb9b2886dcd0cd12cbabd1ba61f"
+  },
+  "AWK_2013": {
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/a/NYSE_AWK_2013.pdf",
+    "sha256": "984e577721507ef50de369e9efa3cf8cd9d0f9637f4bc3b6c78a0076fa3ee42b"
+  }
+}

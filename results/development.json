@@ -1,0 +1,28 @@
+{
+  "reader": {
+    "questions": 900,
+    "files": 749,
+    "wins": 9,
+    "losses": 3,
+    "weighted_nm": [
+      79.392,
+      79.875
+    ],
+    "delta_pp": 0.483,
+    "paired_file_bootstrap_95_pp": [
+      -0.403,
+      1.38
+    ]
+  },
+  "annual_reports": {
+    "questions": 20,
+    "flat_matches": 13,
+    "hierarchical_matches": 13,
+    "wins": 0,
+    "losses": 0,
+    "expanded": 11,
+    "aligned": 16,
+    "flat_hit5": 15,
+    "hierarchical_hit5": 16
+  }
+}

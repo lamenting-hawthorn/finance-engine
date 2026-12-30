@@ -1,0 +1,13 @@
+[project]
+name = "finance-engine"
+version = "0.1.0"
+description = "Open-source question answering over company filings: finds the page, computes the answer, shows the source."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2",
+    "pypdfium2>=4.30",
+    "scipy>=1.14",
+]

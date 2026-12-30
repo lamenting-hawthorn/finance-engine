@@ -1,0 +1,900 @@
+{"id": "convfinqa_2288", "subset": "ConvFinQA", "score": 100, "value": 353.0, "flags": []}
+{"id": "finqa_train_2676", "subset": "FinQA", "score": 0, "value": 17.63015551048005, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_333", "subset": "FinQA", "score": 25, "value": 25.766871165644172, "flags": ["row label unconfirmed"]}
+{"id": "convfinqa_2039", "subset": "ConvFinQA", "score": 0, "value": 2000.0, "flags": ["no cited inputs", "unsupported input or constant"]}
+{"id": "convfinqa_787", "subset": "ConvFinQA", "score": 25, "value": 158.3, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "finqa_train_3289", "subset": "FinQA", "score": 100, "value": 37.75438596491228, "flags": []}
+{"id": "convfinqa_562", "subset": "ConvFinQA", "score": 100, "value": 19.119657788673784, "flags": []}
+{"id": "tatqa_dev_10214", "subset": "TAT-DQA", "score": 25, "value": 24.0, "flags": ["year column mismatch"]}
+{"id": "finqa_train_2101", "subset": "FinQA", "score": 100, "value": 2.904609690444145, "flags": []}
+{"id": "tatqa_train_5825", "subset": "TAT-DQA", "score": 25, "value": 199.99999999999997, "flags": ["period unconfirmed"]}
+{"id": "tatqa_train_880", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "tatqa_dev_10413", "subset": "TAT-DQA", "score": 100, "value": 103493.33333333333, "flags": []}
+{"id": "finqa_train_4282", "subset": "FinQA", "score": 50, "value": 54.0, "flags": ["unsupported input or constant"]}
+{"id": "tatqa_train_5042", "subset": "TAT-DQA", "score": 0, "value": -10.0, "flags": ["sign mismatch"]}
+{"id": "convfinqa_780", "subset": "ConvFinQA", "score": 0, "value": 514000.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_3549", "subset": "FinQA", "score": 100, "value": 110774.5, "flags": []}
+{"id": "convfinqa_1288", "subset": "ConvFinQA", "score": 100, "value": 57.25190839694656, "flags": []}
+{"id": "convfinqa_323", "subset": "ConvFinQA", "score": 0, "value": 280.1, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_6083", "subset": "TAT-DQA", "score": 50, "value": 1794.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_4328", "subset": "FinQA", "score": 100, "value": 554.5454545454546, "flags": []}
+{"id": "tatqa_dev_10883", "subset": "TAT-DQA", "score": 100, "value": -1100.0, "flags": []}
+{"id": "convfinqa_1759", "subset": "ConvFinQA", "score": 100, "value": 1.4435943320429478, "flags": []}
+{"id": "finqa_train_2428", "subset": "FinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_train_1216", "subset": "FinQA", "score": 25, "value": 3.6269430051813467, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_126", "subset": "ConvFinQA", "score": 0, "value": 62.2, "flags": ["row label unconfirmed"]}
+{"id": "finqa_train_3182", "subset": "FinQA", "score": 0, "value": 27.5, "flags": ["ambiguous figure", "sign mismatch", "unsupported input or constant"]}
+{"id": "tatqa_train_84", "subset": "TAT-DQA", "score": 100, "value": 10443.0, "flags": []}
+{"id": "tatqa_train_6130", "subset": "TAT-DQA", "score": 100, "value": -22760.0, "flags": []}
+{"id": "tatqa_train_1928", "subset": "TAT-DQA", "score": 25, "value": 20.455824423185142, "flags": ["year column mismatch"]}
+{"id": "convfinqa_53", "subset": "ConvFinQA", "score": 100, "value": 16.300000000000004, "flags": []}
+{"id": "tatqa_train_6857", "subset": "TAT-DQA", "score": 25, "value": 4.716157205240175, "flags": ["period unconfirmed"]}
+{"id": "tatqa_train_3707", "subset": "TAT-DQA", "score": 100, "value": 2019.0, "flags": []}
+{"id": "convfinqa_3209", "subset": "ConvFinQA", "score": 100, "value": 663750000.0, "flags": []}
+{"id": "tatqa_train_566", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "tatqa_train_873", "subset": "TAT-DQA", "score": 100, "value": 386.5488640461594, "flags": []}
+{"id": "convfinqa_2884", "subset": "ConvFinQA", "score": 100, "value": 64.0, "flags": []}
+{"id": "tatqa_train_1300", "subset": "TAT-DQA", "score": 25, "value": 52.099999999999994, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_3590", "subset": "TAT-DQA", "score": 100, "value": 2859903.0, "flags": []}
+{"id": "convfinqa_1444", "subset": "ConvFinQA", "score": 100, "value": 94.2, "flags": []}
+{"id": "finqa_train_3142", "subset": "FinQA", "score": 100, "value": 39.36170212765958, "flags": []}
+{"id": "finqa_train_4047", "subset": "FinQA", "score": 100, "value": 36.84210526315789, "flags": []}
+{"id": "convfinqa_2637", "subset": "ConvFinQA", "score": 100, "value": 82.4, "flags": []}
+{"id": "tatqa_train_6497", "subset": "TAT-DQA", "score": 100, "value": 2019.0, "flags": []}
+{"id": "tatqa_train_1968", "subset": "TAT-DQA", "score": 100, "value": 139924.46999999997, "flags": []}
+{"id": "convfinqa_311", "subset": "ConvFinQA", "score": 100, "value": 529370.0, "flags": []}
+{"id": "tatqa_train_8908", "subset": "TAT-DQA", "score": 50, "value": 17.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_5591", "subset": "FinQA", "score": 0, "value": 2.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_dev_630", "subset": "FinQA", "score": 25, "value": 1.411764705882353, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "convfinqa_1392", "subset": "ConvFinQA", "score": 25, "value": 538.56, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_23", "subset": "ConvFinQA", "score": 100, "value": 475000.0, "flags": []}
+{"id": "convfinqa_3323", "subset": "ConvFinQA", "score": 50, "value": 562.0, "flags": ["source scale missing"]}
+{"id": "tatqa_train_8348", "subset": "TAT-DQA", "score": 100, "value": 39.805078225185945, "flags": []}
+{"id": "tatqa_train_929", "subset": "TAT-DQA", "score": 50, "value": 98506.0, "flags": ["source scale missing"]}
+{"id": "convfinqa_2499", "subset": "ConvFinQA", "score": 100, "value": 28520.0, "flags": []}
+{"id": "tatqa_train_5688", "subset": "TAT-DQA", "score": 100, "value": 30.3, "flags": []}
+{"id": "finqa_train_2152", "subset": "FinQA", "score": 100, "value": 0.6999644085893938, "flags": []}
+{"id": "finqa_dev_685", "subset": "FinQA", "score": 100, "value": 257.0, "flags": []}
+{"id": "convfinqa_1281", "subset": "ConvFinQA", "score": 25, "value": 12.107597488623927, "flags": ["row label unconfirmed"]}
+{"id": "convfinqa_1800", "subset": "ConvFinQA", "score": 50, "value": 23443.0, "flags": ["unsupported input or constant"]}
+{"id": "finqa_train_4363", "subset": "FinQA", "score": 25, "value": 8.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_4539", "subset": "TAT-DQA", "score": 100, "value": 20.51, "flags": []}
+{"id": "tatqa_train_8434", "subset": "TAT-DQA", "score": 100, "value": -7273933.0, "flags": []}
+{"id": "finqa_train_3354", "subset": "FinQA", "score": 100, "value": -7.154359328272372, "flags": []}
+{"id": "convfinqa_2754", "subset": "ConvFinQA", "score": 100, "value": 10646.0, "flags": []}
+{"id": "finqa_train_1665", "subset": "FinQA", "score": 100, "value": 50.33692328665745, "flags": []}
+{"id": "convfinqa_532", "subset": "ConvFinQA", "score": 100, "value": 3.85, "flags": []}
+{"id": "convfinqa_628", "subset": "ConvFinQA", "score": 100, "value": 60.61000000000001, "flags": []}
+{"id": "tatqa_train_1470", "subset": "TAT-DQA", "score": 100, "value": 4885.0, "flags": []}
+{"id": "finqa_dev_389", "subset": "FinQA", "score": 100, "value": 57.593123209169065, "flags": []}
+{"id": "tatqa_train_716", "subset": "TAT-DQA", "score": 100, "value": 0.6933333333333334, "flags": []}
+{"id": "finqa_dev_623", "subset": "FinQA", "score": 100, "value": 56.75675675675676, "flags": []}
+{"id": "finqa_train_4748", "subset": "FinQA", "score": 100, "value": 309.0, "flags": []}
+{"id": "finqa_train_5812", "subset": "FinQA", "score": 100, "value": 12.340966921119593, "flags": []}
+{"id": "tatqa_train_3116", "subset": "TAT-DQA", "score": 50, "value": 16533.0, "flags": ["source scale missing"]}
+{"id": "tatqa_train_1867", "subset": "TAT-DQA", "score": 100, "value": 44.89795918367345, "flags": []}
+{"id": "tatqa_train_1852", "subset": "TAT-DQA", "score": 100, "value": 3465.0, "flags": []}
+{"id": "convfinqa_1177", "subset": "ConvFinQA", "score": 100, "value": 39300.0, "flags": []}
+{"id": "finqa_train_4729", "subset": "FinQA", "score": 25, "value": -10863.0, "flags": ["ambiguous figure", "scale unconfirmed"]}
+{"id": "convfinqa_3343", "subset": "ConvFinQA", "score": 50, "value": 1858.0, "flags": ["source scale missing"]}
+{"id": "tatqa_dev_10701", "subset": "TAT-DQA", "score": 0, "value": 2.5, "flags": ["ambiguous figure", "year column mismatch"]}
+{"id": "convfinqa_2841", "subset": "ConvFinQA", "score": 50, "value": 2713.0, "flags": ["source scale missing"]}
+{"id": "tatqa_train_958", "subset": "TAT-DQA", "score": 100, "value": -48.09769844997652, "flags": []}
+{"id": "finqa_train_6213", "subset": "FinQA", "score": 50, "value": 400.00000000000034, "flags": ["scale conversion unconfirmed", "unsupported input or constant"]}
+{"id": "convfinqa_2879", "subset": "ConvFinQA", "score": 100, "value": 53.180866484135926, "flags": []}
+{"id": "tatqa_train_4629", "subset": "TAT-DQA", "score": 100, "value": 0.8250728749508653, "flags": []}
+{"id": "finqa_train_3675", "subset": "FinQA", "score": 25, "value": 1999.9999999999998, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_4716", "subset": "FinQA", "score": 50, "value": 200.85200846, "flags": ["source scale missing"]}
+{"id": "finqa_train_5971", "subset": "FinQA", "score": 25, "value": 18.60087648109073, "flags": ["ambiguous figure", "sign mismatch"]}
+{"id": "convfinqa_380", "subset": "ConvFinQA", "score": 100, "value": 2131.0, "flags": []}
+{"id": "tatqa_train_3463", "subset": "TAT-DQA", "score": 50, "value": 13.0, "flags": ["unsupported input or constant"]}
+{"id": "convfinqa_1135", "subset": "ConvFinQA", "score": 100, "value": 35000.0, "flags": []}
+{"id": "tatqa_train_3080", "subset": "TAT-DQA", "score": 100, "value": 13753.5, "flags": []}
+{"id": "tatqa_train_2786", "subset": "TAT-DQA", "score": 100, "value": 84000.0, "flags": []}
+{"id": "convfinqa_1090", "subset": "ConvFinQA", "score": 100, "value": 110.57, "flags": []}
+{"id": "convfinqa_120", "subset": "ConvFinQA", "score": 100, "value": 12.2, "flags": []}
+{"id": "finqa_train_897", "subset": "FinQA", "score": 25, "value": 22.55192878338279, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_2779", "subset": "ConvFinQA", "score": 100, "value": 1.2999999999999998, "flags": []}
+{"id": "convfinqa_377", "subset": "ConvFinQA", "score": 0, "value": 30774.0, "flags": ["row label unconfirmed", "source scale missing"]}
+{"id": "finqa_train_1055", "subset": "FinQA", "score": 25, "value": 322.0, "flags": ["period unconfirmed"]}
+{"id": "tatqa_dev_11256", "subset": "TAT-DQA", "score": 100, "value": -1.9817351598173556, "flags": []}
+{"id": "finqa_train_1949", "subset": "FinQA", "score": 100, "value": 154.5, "flags": []}
+{"id": "convfinqa_1725", "subset": "ConvFinQA", "score": 0, "value": 0.9450297755382501, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_8891", "subset": "TAT-DQA", "score": 100, "value": 8.0, "flags": []}
+{"id": "convfinqa_2847", "subset": "ConvFinQA", "score": 100, "value": 19700.0, "flags": []}
+{"id": "tatqa_train_1756", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "convfinqa_1069", "subset": "ConvFinQA", "score": 50, "value": -4.100000000000023, "flags": ["scale mismatch"]}
+{"id": "convfinqa_1304", "subset": "ConvFinQA", "score": 50, "value": 4457.0, "flags": ["source scale missing"]}
+{"id": "tatqa_train_3711", "subset": "TAT-DQA", "score": 100, "value": 145.5, "flags": []}
+{"id": "finqa_train_1544", "subset": "FinQA", "score": 33, "value": 2014.0, "flags": ["ambiguous figure", "period unconfirmed"]}
+{"id": "convfinqa_1699", "subset": "ConvFinQA", "score": 0, "value": 1233672.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_2603", "subset": "FinQA", "score": 100, "value": 90.72602739726027, "flags": []}
+{"id": "convfinqa_2891", "subset": "ConvFinQA", "score": 100, "value": 2161.0, "flags": []}
+{"id": "convfinqa_1341", "subset": "ConvFinQA", "score": 100, "value": 33.0, "flags": []}
+{"id": "tatqa_train_8860", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_train_2039", "subset": "FinQA", "score": 50, "value": 3.3200000000000074, "flags": ["scale unconfirmed"]}
+{"id": "finqa_train_797", "subset": "FinQA", "score": 50, "value": 272.0720720720721, "flags": ["unsupported input or constant"]}
+{"id": "finqa_train_4524", "subset": "FinQA", "score": 100, "value": 9.165573489990305, "flags": []}
+{"id": "tatqa_train_7691", "subset": "TAT-DQA", "score": 0, "value": 1165910.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_419", "subset": "FinQA", "score": 100, "value": 44.666666666666664, "flags": []}
+{"id": "finqa_train_5403", "subset": "FinQA", "score": 25, "value": 77.59407069555301, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_2426", "subset": "ConvFinQA", "score": 100, "value": 34.7, "flags": []}
+{"id": "tatqa_dev_10764", "subset": "TAT-DQA", "score": 100, "value": 0.5, "flags": []}
+{"id": "tatqa_train_1908", "subset": "TAT-DQA", "score": 100, "value": 2018.0, "flags": []}
+{"id": "convfinqa_2422", "subset": "ConvFinQA", "score": 25, "value": 9.000000000000007, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_4381", "subset": "FinQA", "score": 100, "value": 1.565891472868217, "flags": []}
+{"id": "tatqa_train_3662", "subset": "TAT-DQA", "score": 100, "value": 10464.545454545454, "flags": []}
+{"id": "tatqa_train_4703", "subset": "TAT-DQA", "score": 100, "value": 18028475.0, "flags": []}
+{"id": "convfinqa_711", "subset": "ConvFinQA", "score": 100, "value": 286.8, "flags": []}
+{"id": "convfinqa_3002", "subset": "ConvFinQA", "score": 0, "value": 91.0, "flags": ["ambiguous figure", "different page from citation", "percentage unconfirmed", "row label unconfirmed"]}
+{"id": "finqa_train_1818", "subset": "FinQA", "score": 100, "value": 4.714765100671141, "flags": []}
+{"id": "tatqa_train_5742", "subset": "TAT-DQA", "score": 100, "value": 7588.0, "flags": []}
+{"id": "tatqa_train_5651", "subset": "TAT-DQA", "score": 100, "value": 5.0, "flags": []}
+{"id": "finqa_train_3270", "subset": "FinQA", "score": 0, "value": 27.08211576407414, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_270", "subset": "FinQA", "score": 100, "value": 25.0, "flags": []}
+{"id": "convfinqa_196", "subset": "ConvFinQA", "score": 100, "value": 0.0007289999999999999, "flags": []}
+{"id": "convfinqa_1278", "subset": "ConvFinQA", "score": 100, "value": 3.9800000000000004, "flags": []}
+{"id": "convfinqa_1064", "subset": "ConvFinQA", "score": 0, "value": -29.5, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_1228", "subset": "TAT-DQA", "score": 50, "value": 782.0, "flags": ["source scale missing"]}
+{"id": "tatqa_train_464", "subset": "TAT-DQA", "score": 100, "value": 2019.0, "flags": []}
+{"id": "tatqa_train_3263", "subset": "TAT-DQA", "score": 0, "value": 4, "flags": ["no cited inputs", "unsupported input or constant"]}
+{"id": "convfinqa_374", "subset": "ConvFinQA", "score": 100, "value": 2564.4, "flags": []}
+{"id": "tatqa_train_2690", "subset": "TAT-DQA", "score": 100, "value": -79.0, "flags": []}
+{"id": "tatqa_train_6656", "subset": "TAT-DQA", "score": 0, "value": -5.395827493693188, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_6657", "subset": "TAT-DQA", "score": 50, "value": 1414.0, "flags": ["source scale missing"]}
+{"id": "tatqa_train_5472", "subset": "TAT-DQA", "score": 100, "value": 542.8881650380022, "flags": []}
+{"id": "finqa_dev_338", "subset": "FinQA", "score": 100, "value": -262.0, "flags": []}
+{"id": "tatqa_train_882", "subset": "TAT-DQA", "score": 0, "value": 5120.1, "flags": ["period unconfirmed"]}
+{"id": "finqa_train_3359", "subset": "FinQA", "score": 100, "value": 2.1141649048625792, "flags": []}
+{"id": "convfinqa_2877", "subset": "ConvFinQA", "score": 50, "value": 1598.6999999999998, "flags": ["source scale missing"]}
+{"id": "tatqa_dev_10271", "subset": "TAT-DQA", "score": 50, "value": 4071.0, "flags": ["source scale missing"]}
+{"id": "convfinqa_1714", "subset": "ConvFinQA", "score": 25, "value": 36.25999999999999, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_3189", "subset": "TAT-DQA", "score": 50, "value": 19786.0, "flags": ["source scale missing"]}
+{"id": "convfinqa_32", "subset": "ConvFinQA", "score": 50, "value": 164.2, "flags": ["source scale missing"]}
+{"id": "tatqa_train_3391", "subset": "TAT-DQA", "score": 100, "value": 68.39622641509435, "flags": []}
+{"id": "finqa_train_63", "subset": "FinQA", "score": 25, "value": -13.33333333333333, "flags": ["ambiguous figure"]}
+{"id": "tatqa_dev_10545", "subset": "TAT-DQA", "score": 100, "value": 368.1308679823721, "flags": []}
+{"id": "convfinqa_1271", "subset": "ConvFinQA", "score": 25, "value": 0.4948989581579016, "flags": ["ambiguous figure"]}
+{"id": "finqa_dev_7", "subset": "FinQA", "score": 100, "value": 2330.7791371538956, "flags": []}
+{"id": "convfinqa_2179", "subset": "ConvFinQA", "score": 0, "value": 22.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_5061", "subset": "FinQA", "score": 25, "value": -403.31325301204816, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_4329", "subset": "TAT-DQA", "score": 0, "value": 80.56483300589392, "flags": ["period unconfirmed"]}
+{"id": "finqa_train_4472", "subset": "FinQA", "score": 100, "value": 4.5, "flags": []}
+{"id": "tatqa_train_281", "subset": "TAT-DQA", "score": 25, "value": 1.6473406804024917, "flags": ["period unconfirmed"]}
+{"id": "tatqa_train_3390", "subset": "TAT-DQA", "score": 100, "value": 423531.0, "flags": []}
+{"id": "finqa_train_5478", "subset": "FinQA", "score": 100, "value": -86.0, "flags": []}
+{"id": "finqa_train_4758", "subset": "FinQA", "score": 0, "value": 2.3333333333333335, "flags": ["ambiguous figure"]}
+{"id": "finqa_dev_21", "subset": "FinQA", "score": 100, "value": 1.106234096692112, "flags": []}
+{"id": "convfinqa_2629", "subset": "ConvFinQA", "score": 50, "value": 24.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_1125", "subset": "FinQA", "score": 100, "value": 3.64, "flags": []}
+{"id": "convfinqa_3307", "subset": "ConvFinQA", "score": 100, "value": -10.319999999999993, "flags": []}
+{"id": "finqa_dev_355", "subset": "FinQA", "score": 100, "value": 6.2097448252126455, "flags": []}
+{"id": "finqa_dev_169", "subset": "FinQA", "score": 100, "value": 23.12539071496726, "flags": []}
+{"id": "convfinqa_2777", "subset": "ConvFinQA", "score": 100, "value": 151202.0, "flags": []}
+{"id": "convfinqa_738", "subset": "ConvFinQA", "score": 100, "value": 44.57001927350652, "flags": []}
+{"id": "tatqa_train_3176", "subset": "TAT-DQA", "score": 0, "value": -293084.0, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_5110", "subset": "TAT-DQA", "score": 25, "value": 21951.0, "flags": ["year column mismatch"]}
+{"id": "finqa_dev_618", "subset": "FinQA", "score": 25, "value": 0.5753554502369668, "flags": ["ambiguous figure", "sign mismatch"]}
+{"id": "finqa_train_730", "subset": "FinQA", "score": 25, "value": 58.77167205406993, "flags": ["ambiguous figure", "mixed scales in percentage calculation", "unsupported input or constant"]}
+{"id": "tatqa_train_3431", "subset": "TAT-DQA", "score": 100, "value": 172.7, "flags": []}
+{"id": "tatqa_train_7881", "subset": "TAT-DQA", "score": 100, "value": 321.0, "flags": []}
+{"id": "tatqa_train_139", "subset": "TAT-DQA", "score": 100, "value": 62.0, "flags": []}
+{"id": "convfinqa_669", "subset": "ConvFinQA", "score": 50, "value": 212.9, "flags": ["source scale missing"]}
+{"id": "finqa_train_3506", "subset": "FinQA", "score": 100, "value": 53.990610328638496, "flags": []}
+{"id": "tatqa_train_2874", "subset": "TAT-DQA", "score": 0, "value": 2000.0, "flags": ["row label unconfirmed", "source scale missing"]}
+{"id": "finqa_train_686", "subset": "FinQA", "score": 100, "value": 57.4779093985468, "flags": []}
+{"id": "tatqa_train_872", "subset": "TAT-DQA", "score": 100, "value": 1, "flags": []}
+{"id": "finqa_train_6127", "subset": "FinQA", "score": 100, "value": 54.248366013071895, "flags": []}
+{"id": "convfinqa_866", "subset": "ConvFinQA", "score": 100, "value": 11.7, "flags": []}
+{"id": "finqa_train_5566", "subset": "FinQA", "score": 100, "value": 29.942857142857143, "flags": []}
+{"id": "tatqa_train_1381", "subset": "TAT-DQA", "score": 25, "value": 671.0, "flags": ["period unconfirmed"]}
+{"id": "tatqa_train_4152", "subset": "TAT-DQA", "score": 50, "value": -761.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_1153", "subset": "FinQA", "score": 100, "value": 20.799999999999955, "flags": []}
+{"id": "finqa_train_254", "subset": "FinQA", "score": 100, "value": 9104.0, "flags": []}
+{"id": "finqa_train_4014", "subset": "FinQA", "score": 100, "value": 28.104575163398692, "flags": []}
+{"id": "convfinqa_1062", "subset": "ConvFinQA", "score": 100, "value": -124.0, "flags": []}
+{"id": "convfinqa_1712", "subset": "ConvFinQA", "score": 0, "value": 13.57, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "tatqa_train_1437", "subset": "TAT-DQA", "score": 100, "value": 8.720444093464023, "flags": []}
+{"id": "finqa_train_3591", "subset": "FinQA", "score": 0, "value": 1.0, "flags": ["no cited inputs", "unsupported input or constant"]}
+{"id": "tatqa_train_8513", "subset": "TAT-DQA", "score": 100, "value": 12.1, "flags": []}
+{"id": "finqa_train_359", "subset": "FinQA", "score": 0, "value": 13.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_3334", "subset": "FinQA", "score": 100, "value": 89.5333498227389, "flags": []}
+{"id": "convfinqa_3446", "subset": "ConvFinQA", "score": 0, "value": 5829.0, "flags": ["ambiguous figure", "scale mismatch", "sign mismatch"]}
+{"id": "finqa_dev_61", "subset": "FinQA", "score": 25, "value": 59.35645110902843, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_1974", "subset": "FinQA", "score": 100, "value": 28.993055555555554, "flags": []}
+{"id": "tatqa_train_8779", "subset": "TAT-DQA", "score": 25, "value": -15.690833509476501, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_286", "subset": "ConvFinQA", "score": 100, "value": 124.0, "flags": []}
+{"id": "tatqa_train_7060", "subset": "TAT-DQA", "score": 100, "value": 52.40152347843869, "flags": []}
+{"id": "convfinqa_854", "subset": "ConvFinQA", "score": 50, "value": 114.0, "flags": ["unsupported input or constant"]}
+{"id": "finqa_train_2777", "subset": "FinQA", "score": 100, "value": 119.89, "flags": []}
+{"id": "finqa_train_4807", "subset": "FinQA", "score": 0, "value": 1.1632183908045977, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "convfinqa_3395", "subset": "ConvFinQA", "score": 100, "value": 81.70254403131115, "flags": []}
+{"id": "finqa_train_3544", "subset": "FinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_train_1041", "subset": "FinQA", "score": 100, "value": 36652.0, "flags": []}
+{"id": "finqa_dev_742", "subset": "FinQA", "score": 100, "value": 1.724748966331955, "flags": []}
+{"id": "tatqa_train_1051", "subset": "TAT-DQA", "score": 50, "value": 58.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_1156", "subset": "FinQA", "score": 100, "value": 38.29671994198162, "flags": []}
+{"id": "convfinqa_3303", "subset": "ConvFinQA", "score": 0, "value": 2009.0, "flags": ["row label unconfirmed"]}
+{"id": "finqa_train_3580", "subset": "FinQA", "score": 25, "value": 13.661164445058361, "flags": ["ambiguous figure", "sign mismatch"]}
+{"id": "finqa_train_318", "subset": "FinQA", "score": 100, "value": 37.44650499286733, "flags": []}
+{"id": "convfinqa_2735", "subset": "ConvFinQA", "score": 100, "value": 13249.0, "flags": []}
+{"id": "tatqa_train_117", "subset": "TAT-DQA", "score": 100, "value": 3.9503072521399285, "flags": []}
+{"id": "convfinqa_171", "subset": "ConvFinQA", "score": 50, "value": 432.0, "flags": ["scale mismatch"]}
+{"id": "tatqa_train_3179", "subset": "TAT-DQA", "score": 0, "value": -85.4479838354251, "flags": ["row label unconfirmed"]}
+{"id": "finqa_train_3822", "subset": "FinQA", "score": 100, "value": 80.0, "flags": []}
+{"id": "tatqa_dev_10553", "subset": "TAT-DQA", "score": 100, "value": 590.0, "flags": []}
+{"id": "convfinqa_1226", "subset": "ConvFinQA", "score": 100, "value": 658.0, "flags": []}
+{"id": "convfinqa_3347", "subset": "ConvFinQA", "score": 100, "value": 593.7, "flags": []}
+{"id": "convfinqa_2152", "subset": "ConvFinQA", "score": 100, "value": 17.9, "flags": []}
+{"id": "convfinqa_2126", "subset": "ConvFinQA", "score": 100, "value": 6100000.0, "flags": []}
+{"id": "tatqa_train_2948", "subset": "TAT-DQA", "score": 50, "value": 7819.0, "flags": ["calculation reversed the source sign"]}
+{"id": "convfinqa_2805", "subset": "ConvFinQA", "score": 100, "value": 267748.0, "flags": []}
+{"id": "convfinqa_3421", "subset": "ConvFinQA", "score": 100, "value": 97.9, "flags": []}
+{"id": "tatqa_train_7776", "subset": "TAT-DQA", "score": 50, "value": 27436.0, "flags": ["source scale missing"]}
+{"id": "convfinqa_2094", "subset": "ConvFinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_train_3789", "subset": "FinQA", "score": 0, "value": -179288.0, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_3067", "subset": "ConvFinQA", "score": 25, "value": 93.5, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_5827", "subset": "FinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "tatqa_train_4080", "subset": "TAT-DQA", "score": 100, "value": 0.10000000000000009, "flags": []}
+{"id": "finqa_dev_1", "subset": "FinQA", "score": 25, "value": 93.5, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_1129", "subset": "TAT-DQA", "score": 100, "value": 852.4577270939835, "flags": []}
+{"id": "convfinqa_1310", "subset": "ConvFinQA", "score": 100, "value": 85.0, "flags": []}
+{"id": "finqa_train_3572", "subset": "FinQA", "score": 0, "value": -6.928406466512703, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_2285", "subset": "ConvFinQA", "score": 0, "value": 1.55, "flags": ["ambiguous figure", "scale unconfirmed"]}
+{"id": "convfinqa_3359", "subset": "ConvFinQA", "score": 100, "value": 495.0, "flags": []}
+{"id": "convfinqa_608", "subset": "ConvFinQA", "score": 50, "value": 7373.0, "flags": ["source scale missing", "unsupported input or constant"]}
+{"id": "finqa_train_1594", "subset": "FinQA", "score": 25, "value": 2231.5789473684213, "flags": ["ambiguous figure", "scale conversion unconfirmed", "unsupported input or constant"]}
+{"id": "tatqa_train_7047", "subset": "TAT-DQA", "score": 100, "value": -2042747.0, "flags": []}
+{"id": "tatqa_train_2744", "subset": "TAT-DQA", "score": 100, "value": -77.08333333333334, "flags": []}
+{"id": "convfinqa_422", "subset": "ConvFinQA", "score": 100, "value": 105.0, "flags": []}
+{"id": "tatqa_train_4959", "subset": "TAT-DQA", "score": 50, "value": 2, "flags": ["unsupported input or constant"]}
+{"id": "convfinqa_2759", "subset": "ConvFinQA", "score": 100, "value": -6.0, "flags": []}
+{"id": "tatqa_train_3593", "subset": "TAT-DQA", "score": 100, "value": 44.44444444444444, "flags": []}
+{"id": "convfinqa_717", "subset": "ConvFinQA", "score": 100, "value": 18.8, "flags": []}
+{"id": "finqa_train_3018", "subset": "FinQA", "score": 50, "value": 0.6999999999999993, "flags": ["unsupported input or constant"]}
+{"id": "finqa_dev_778", "subset": "FinQA", "score": 0, "value": 768.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_5425", "subset": "TAT-DQA", "score": 50, "value": 2.0, "flags": ["unsupported input or constant"]}
+{"id": "convfinqa_2480", "subset": "ConvFinQA", "score": 25, "value": 37.75, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_5218", "subset": "TAT-DQA", "score": 100, "value": 16.666666666666654, "flags": []}
+{"id": "finqa_train_2253", "subset": "FinQA", "score": 100, "value": false, "flags": []}
+{"id": "finqa_dev_70", "subset": "FinQA", "score": 100, "value": -3.6430189994770843, "flags": []}
+{"id": "convfinqa_1017", "subset": "ConvFinQA", "score": 100, "value": 1.4202127659574468, "flags": []}
+{"id": "tatqa_train_5608", "subset": "TAT-DQA", "score": 100, "value": 2018.0, "flags": []}
+{"id": "convfinqa_732", "subset": "ConvFinQA", "score": 100, "value": 21.0, "flags": []}
+{"id": "tatqa_train_8571", "subset": "TAT-DQA", "score": 100, "value": 32.67326732673268, "flags": []}
+{"id": "tatqa_train_3834", "subset": "TAT-DQA", "score": 0, "value": 2019.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_4434", "subset": "FinQA", "score": 100, "value": 48.95584495646143, "flags": []}
+{"id": "tatqa_dev_10380", "subset": "TAT-DQA", "score": 100, "value": 9021.0, "flags": []}
+{"id": "finqa_train_1611", "subset": "FinQA", "score": 100, "value": 4.0, "flags": []}
+{"id": "convfinqa_249", "subset": "ConvFinQA", "score": 100, "value": 87.23, "flags": []}
+{"id": "convfinqa_3132", "subset": "ConvFinQA", "score": 100, "value": 593.7, "flags": []}
+{"id": "finqa_train_4455", "subset": "FinQA", "score": 100, "value": 7.4074074074074066, "flags": []}
+{"id": "finqa_train_18", "subset": "FinQA", "score": 100, "value": 3.614457831325301, "flags": []}
+{"id": "tatqa_train_6003", "subset": "TAT-DQA", "score": 100, "value": -28.0, "flags": []}
+{"id": "convfinqa_7", "subset": "ConvFinQA", "score": 100, "value": 16.0, "flags": []}
+{"id": "finqa_train_181", "subset": "FinQA", "score": 100, "value": 24.74029680365297, "flags": []}
+{"id": "finqa_train_2414", "subset": "FinQA", "score": 100, "value": -1.2042349769797132, "flags": []}
+{"id": "convfinqa_2943", "subset": "ConvFinQA", "score": 100, "value": 114.0, "flags": []}
+{"id": "finqa_train_2080", "subset": "FinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "tatqa_train_7458", "subset": "TAT-DQA", "score": 100, "value": 2018.0, "flags": []}
+{"id": "tatqa_train_8541", "subset": "TAT-DQA", "score": 100, "value": 61.13679164526622, "flags": []}
+{"id": "convfinqa_1363", "subset": "ConvFinQA", "score": 50, "value": 213.0, "flags": ["source scale missing"]}
+{"id": "convfinqa_116", "subset": "ConvFinQA", "score": 100, "value": 36.5514759420542, "flags": []}
+{"id": "convfinqa_132", "subset": "ConvFinQA", "score": 50, "value": 185.0, "flags": ["scale unconfirmed"]}
+{"id": "finqa_train_2136", "subset": "FinQA", "score": 0, "value": 0.0, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_1332", "subset": "ConvFinQA", "score": 100, "value": 10.300000000000011, "flags": []}
+{"id": "finqa_dev_850", "subset": "FinQA", "score": 100, "value": 3.039073806078148, "flags": []}
+{"id": "finqa_train_5007", "subset": "FinQA", "score": 33, "value": 1520.5, "flags": ["ambiguous figure"]}
+{"id": "tatqa_dev_10484", "subset": "TAT-DQA", "score": 100, "value": 321.0, "flags": []}
+{"id": "convfinqa_1606", "subset": "ConvFinQA", "score": 100, "value": 3476.0, "flags": []}
+{"id": "tatqa_train_3612", "subset": "TAT-DQA", "score": 50, "value": 21500.0, "flags": ["source scale missing"]}
+{"id": "tatqa_train_2177", "subset": "TAT-DQA", "score": 0, "value": 2019.0, "flags": ["dash may mean zero or missing"]}
+{"id": "tatqa_train_8985", "subset": "TAT-DQA", "score": 50, "value": 182.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_2739", "subset": "FinQA", "score": 25, "value": 5.33596837944664, "flags": ["period unconfirmed"]}
+{"id": "finqa_train_3517", "subset": "FinQA", "score": 100, "value": true, "flags": []}
+{"id": "tatqa_train_2767", "subset": "TAT-DQA", "score": 0, "value": 295.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_2817", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "tatqa_train_606", "subset": "TAT-DQA", "score": 100, "value": 20.362473347547976, "flags": []}
+{"id": "tatqa_train_8243", "subset": "TAT-DQA", "score": 100, "value": 38281.0, "flags": []}
+{"id": "convfinqa_3338", "subset": "ConvFinQA", "score": 50, "value": -34.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_4846", "subset": "FinQA", "score": 100, "value": 200.0, "flags": []}
+{"id": "finqa_train_4530", "subset": "FinQA", "score": 0, "value": -5.417829584633065, "flags": ["ambiguous figure"]}
+{"id": "finqa_dev_2", "subset": "FinQA", "score": 100, "value": 24.691358024691358, "flags": []}
+{"id": "convfinqa_748", "subset": "ConvFinQA", "score": 100, "value": 76.0, "flags": []}
+{"id": "convfinqa_1683", "subset": "ConvFinQA", "score": 0, "value": -646560.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_610", "subset": "TAT-DQA", "score": 100, "value": 15598.0, "flags": []}
+{"id": "finqa_train_1202", "subset": "FinQA", "score": 33, "value": 9291.199999999999, "flags": ["ambiguous figure"]}
+{"id": "tatqa_dev_10354", "subset": "TAT-DQA", "score": 0, "value": 3.5, "flags": ["ambiguous figure", "scale unconfirmed"]}
+{"id": "convfinqa_896", "subset": "ConvFinQA", "score": 25, "value": 8.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_5028", "subset": "FinQA", "score": 100, "value": 83.0, "flags": []}
+{"id": "tatqa_train_6564", "subset": "TAT-DQA", "score": 100, "value": 146.0, "flags": []}
+{"id": "tatqa_train_1947", "subset": "TAT-DQA", "score": 25, "value": -6.473855069353151, "flags": ["period unconfirmed"]}
+{"id": "finqa_dev_546", "subset": "FinQA", "score": 100, "value": 1.2118722399096231, "flags": []}
+{"id": "tatqa_train_2595", "subset": "TAT-DQA", "score": 0, "value": 57.5, "flags": ["sign mismatch"]}
+{"id": "finqa_train_2410", "subset": "FinQA", "score": 100, "value": 23728.050000000003, "flags": []}
+{"id": "convfinqa_1814", "subset": "ConvFinQA", "score": 50, "value": 4300000.0, "flags": ["scale conversion unconfirmed", "unsupported input or constant"]}
+{"id": "tatqa_train_7427", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "convfinqa_1509", "subset": "ConvFinQA", "score": 100, "value": 134.0, "flags": []}
+{"id": "tatqa_train_5765", "subset": "TAT-DQA", "score": 50, "value": 19573.0, "flags": ["source scale missing"]}
+{"id": "convfinqa_1436", "subset": "ConvFinQA", "score": 100, "value": 1252.3, "flags": []}
+{"id": "convfinqa_344", "subset": "ConvFinQA", "score": 100, "value": 21200.0, "flags": []}
+{"id": "finqa_train_6228", "subset": "FinQA", "score": 100, "value": 9.523809523809524, "flags": []}
+{"id": "convfinqa_221", "subset": "ConvFinQA", "score": 0, "value": 0.8, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "tatqa_train_7359", "subset": "TAT-DQA", "score": 0, "value": 124.9, "flags": ["period unconfirmed"]}
+{"id": "finqa_train_6054", "subset": "FinQA", "score": 100, "value": 70.0, "flags": []}
+{"id": "convfinqa_324", "subset": "ConvFinQA", "score": 100, "value": 595.0, "flags": []}
+{"id": "tatqa_train_43", "subset": "TAT-DQA", "score": 100, "value": 343.3333333333333, "flags": []}
+{"id": "tatqa_train_7457", "subset": "TAT-DQA", "score": 100, "value": 8779.0, "flags": []}
+{"id": "convfinqa_2557", "subset": "ConvFinQA", "score": 100, "value": 1800.0, "flags": []}
+{"id": "tatqa_train_7406", "subset": "TAT-DQA", "score": 0, "value": 0.0, "flags": ["ambiguous figure", "year column mismatch"]}
+{"id": "convfinqa_130", "subset": "ConvFinQA", "score": 0, "value": 86.9167429094236, "flags": ["period unconfirmed", "unsupported input or constant"]}
+{"id": "finqa_train_4698", "subset": "FinQA", "score": 50, "value": 276.8181732, "flags": ["source scale missing"]}
+{"id": "tatqa_train_156", "subset": "TAT-DQA", "score": 50, "value": -33.4, "flags": ["source scale missing"]}
+{"id": "finqa_train_5162", "subset": "FinQA", "score": 25, "value": 200.0, "flags": ["different page from citation", "row label unconfirmed"]}
+{"id": "tatqa_train_6293", "subset": "TAT-DQA", "score": 50, "value": 8404.0, "flags": ["source scale missing"]}
+{"id": "tatqa_dev_10498", "subset": "TAT-DQA", "score": 50, "value": 107.15, "flags": ["source scale missing"]}
+{"id": "finqa_train_5771", "subset": "FinQA", "score": 100, "value": 4.0, "flags": []}
+{"id": "tatqa_dev_10746", "subset": "TAT-DQA", "score": 0, "value": 109.0, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_7937", "subset": "TAT-DQA", "score": 100, "value": 39240.0, "flags": []}
+{"id": "finqa_dev_37", "subset": "FinQA", "score": 100, "value": 37.81, "flags": []}
+{"id": "finqa_train_3842", "subset": "FinQA", "score": 100, "value": 0.047, "flags": []}
+{"id": "finqa_train_906", "subset": "FinQA", "score": 25, "value": 11.714261385055726, "flags": ["row label unconfirmed"]}
+{"id": "finqa_train_3364", "subset": "FinQA", "score": 100, "value": 2.631578947368424, "flags": []}
+{"id": "tatqa_train_3806", "subset": "TAT-DQA", "score": 100, "value": 28800.0, "flags": []}
+{"id": "finqa_train_166", "subset": "FinQA", "score": 100, "value": 6.252239006161406, "flags": []}
+{"id": "finqa_train_3742", "subset": "FinQA", "score": 25, "value": 18.551724137931036, "flags": ["ambiguous figure", "mixed scales in percentage calculation"]}
+{"id": "finqa_train_5171", "subset": "FinQA", "score": 100, "value": 49.01960784313725, "flags": []}
+{"id": "convfinqa_2490", "subset": "ConvFinQA", "score": 50, "value": 3142.0, "flags": ["mixed scales need conversion review", "unsupported input or constant"]}
+{"id": "tatqa_train_957", "subset": "TAT-DQA", "score": 100, "value": 32.9, "flags": []}
+{"id": "tatqa_dev_10357", "subset": "TAT-DQA", "score": 100, "value": 2018.0, "flags": []}
+{"id": "convfinqa_34", "subset": "ConvFinQA", "score": 100, "value": 2.8, "flags": []}
+{"id": "finqa_train_1628", "subset": "FinQA", "score": 100, "value": -19.35483870967742, "flags": []}
+{"id": "convfinqa_1331", "subset": "ConvFinQA", "score": 50, "value": 137.2, "flags": ["unsupported input or constant"]}
+{"id": "finqa_train_3053", "subset": "FinQA", "score": 100, "value": 5.514373531007051, "flags": []}
+{"id": "convfinqa_161", "subset": "ConvFinQA", "score": 100, "value": 201.0, "flags": []}
+{"id": "tatqa_train_262", "subset": "TAT-DQA", "score": 100, "value": 0.6552525893045867, "flags": []}
+{"id": "convfinqa_1228", "subset": "ConvFinQA", "score": 100, "value": 8.8, "flags": []}
+{"id": "finqa_train_1712", "subset": "FinQA", "score": 25, "value": 27.82, "flags": ["ambiguous figure"]}
+{"id": "finqa_dev_185", "subset": "FinQA", "score": 100, "value": 85.7795172863666, "flags": []}
+{"id": "finqa_dev_651", "subset": "FinQA", "score": 100, "value": 179062.0, "flags": []}
+{"id": "convfinqa_903", "subset": "ConvFinQA", "score": 100, "value": 1651.0, "flags": []}
+{"id": "finqa_train_4932", "subset": "FinQA", "score": 100, "value": 5.4, "flags": []}
+{"id": "convfinqa_3381", "subset": "ConvFinQA", "score": 50, "value": 296048.0, "flags": ["scale mismatch"]}
+{"id": "finqa_train_4216", "subset": "FinQA", "score": 100, "value": 10.408849915529231, "flags": []}
+{"id": "convfinqa_2762", "subset": "ConvFinQA", "score": 100, "value": 183963696.0, "flags": []}
+{"id": "convfinqa_3278", "subset": "ConvFinQA", "score": 25, "value": 3.7799999999999994, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "tatqa_train_1552", "subset": "TAT-DQA", "score": 100, "value": -1.875177304964539, "flags": []}
+{"id": "convfinqa_1137", "subset": "ConvFinQA", "score": 0, "value": 2.35, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_4975", "subset": "FinQA", "score": 50, "value": 2022.974, "flags": ["scale conversion unconfirmed"]}
+{"id": "convfinqa_2363", "subset": "ConvFinQA", "score": 100, "value": 45.0, "flags": []}
+{"id": "convfinqa_2484", "subset": "ConvFinQA", "score": 100, "value": 322.0, "flags": []}
+{"id": "convfinqa_2984", "subset": "ConvFinQA", "score": 100, "value": 80.0, "flags": []}
+{"id": "finqa_train_2995", "subset": "FinQA", "score": 100, "value": 517.0, "flags": []}
+{"id": "convfinqa_181", "subset": "ConvFinQA", "score": 50, "value": -14.400000000000006, "flags": ["source scale missing"]}
+{"id": "tatqa_train_3417", "subset": "TAT-DQA", "score": 25, "value": 31.55198907290422, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_3723", "subset": "FinQA", "score": 100, "value": 8.484848484848476, "flags": []}
+{"id": "convfinqa_2818", "subset": "ConvFinQA", "score": 0, "value": 2012.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_dev_629", "subset": "FinQA", "score": 100, "value": 151.2, "flags": []}
+{"id": "finqa_dev_60", "subset": "FinQA", "score": 100, "value": 1.0, "flags": []}
+{"id": "tatqa_train_7645", "subset": "TAT-DQA", "score": 50, "value": 61.866666666666674, "flags": ["source scale missing"]}
+{"id": "finqa_train_3583", "subset": "FinQA", "score": 100, "value": 5.314283045665199, "flags": []}
+{"id": "tatqa_train_102", "subset": "TAT-DQA", "score": 0, "value": 8015.0, "flags": ["period unconfirmed"]}
+{"id": "finqa_dev_318", "subset": "FinQA", "score": 100, "value": false, "flags": []}
+{"id": "convfinqa_3232", "subset": "ConvFinQA", "score": 100, "value": 84.8816029143898, "flags": []}
+{"id": "tatqa_train_3170", "subset": "TAT-DQA", "score": 0, "value": 7.573650271842217, "flags": ["period unconfirmed"]}
+{"id": "finqa_train_4122", "subset": "FinQA", "score": 0, "value": -485760.0, "flags": ["year column mismatch"]}
+{"id": "tatqa_train_8990", "subset": "TAT-DQA", "score": 100, "value": 2.0, "flags": []}
+{"id": "tatqa_train_5779", "subset": "TAT-DQA", "score": 0, "value": 40.4, "flags": ["row label unconfirmed"]}
+{"id": "convfinqa_3023", "subset": "ConvFinQA", "score": 0, "value": 10.26, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_429", "subset": "ConvFinQA", "score": 100, "value": 959.2, "flags": []}
+{"id": "convfinqa_1536", "subset": "ConvFinQA", "score": 0, "value": 10.8, "flags": ["ambiguous figure", "sign mismatch", "source scale missing"]}
+{"id": "finqa_train_2388", "subset": "FinQA", "score": 25, "value": 34.96999999999999, "flags": ["ambiguous figure"]}
+{"id": "finqa_dev_467", "subset": "FinQA", "score": 0, "value": 29.46808510638298, "flags": ["row label unconfirmed"]}
+{"id": "convfinqa_2140", "subset": "ConvFinQA", "score": 100, "value": 148.0, "flags": []}
+{"id": "tatqa_train_8199", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "convfinqa_1379", "subset": "ConvFinQA", "score": 0, "value": 2200.0, "flags": ["sign mismatch"]}
+{"id": "tatqa_train_3812", "subset": "TAT-DQA", "score": 0, "value": 27.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_4707", "subset": "FinQA", "score": 0, "value": 117.08706265256306, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_6013", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "convfinqa_1987", "subset": "ConvFinQA", "score": 50, "value": 54.0, "flags": ["unsupported input or constant"]}
+{"id": "finqa_train_2987", "subset": "FinQA", "score": 100, "value": 0.5285714285714286, "flags": []}
+{"id": "tatqa_train_8637", "subset": "TAT-DQA", "score": 100, "value": 87.3956772950995, "flags": []}
+{"id": "convfinqa_2210", "subset": "ConvFinQA", "score": 0, "value": 6.6, "flags": ["ambiguous figure", "percentage reported as a number", "source scale missing"]}
+{"id": "convfinqa_1160", "subset": "ConvFinQA", "score": 25, "value": 337.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_7726", "subset": "TAT-DQA", "score": 0, "value": 37.968099661138275, "flags": ["year column mismatch"]}
+{"id": "convfinqa_611", "subset": "ConvFinQA", "score": 0, "value": 0.31000000000000005, "flags": ["row label unconfirmed", "scale unconfirmed"]}
+{"id": "finqa_train_3876", "subset": "FinQA", "score": 100, "value": 44.57001927350652, "flags": []}
+{"id": "tatqa_train_2457", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "tatqa_dev_10698", "subset": "TAT-DQA", "score": 100, "value": 15.599999999999994, "flags": []}
+{"id": "finqa_train_2261", "subset": "FinQA", "score": 100, "value": 52.249302776767315, "flags": []}
+{"id": "tatqa_train_7438", "subset": "TAT-DQA", "score": 100, "value": 207.0, "flags": []}
+{"id": "convfinqa_41", "subset": "ConvFinQA", "score": 0, "value": 2054.0, "flags": ["ambiguous figure", "sign mismatch"]}
+{"id": "tatqa_train_1004", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_train_1181", "subset": "FinQA", "score": 25, "value": 25584.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_1215", "subset": "TAT-DQA", "score": 100, "value": 182.3, "flags": []}
+{"id": "finqa_train_4820", "subset": "FinQA", "score": 100, "value": 18.16081330868761, "flags": []}
+{"id": "tatqa_train_7629", "subset": "TAT-DQA", "score": 12, "value": 2, "flags": ["ambiguous figure", "period unconfirmed", "unsupported input or constant"]}
+{"id": "finqa_dev_617", "subset": "FinQA", "score": 100, "value": 95.40229885057471, "flags": []}
+{"id": "convfinqa_1312", "subset": "ConvFinQA", "score": 0, "value": 1250000000000000.0, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "tatqa_train_6153", "subset": "TAT-DQA", "score": 100, "value": 61.84229494017587, "flags": []}
+{"id": "tatqa_train_6152", "subset": "TAT-DQA", "score": 100, "value": -79480.0, "flags": []}
+{"id": "finqa_dev_528", "subset": "FinQA", "score": 100, "value": 59.4819020581973, "flags": []}
+{"id": "tatqa_train_6652", "subset": "TAT-DQA", "score": 0, "value": 85923.0, "flags": ["row label unconfirmed"]}
+{"id": "finqa_dev_314", "subset": "FinQA", "score": 33, "value": -67.32999999999998, "flags": ["ambiguous figure", "row label unconfirmed"]}
+{"id": "tatqa_dev_11226", "subset": "TAT-DQA", "score": 100, "value": 39.300000000000004, "flags": []}
+{"id": "tatqa_train_5650", "subset": "TAT-DQA", "score": 100, "value": 2019.0, "flags": []}
+{"id": "convfinqa_190", "subset": "ConvFinQA", "score": 0, "value": 617.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_5402", "subset": "FinQA", "score": 100, "value": false, "flags": []}
+{"id": "tatqa_train_5750", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "convfinqa_1227", "subset": "ConvFinQA", "score": 100, "value": 37.0, "flags": []}
+{"id": "finqa_train_4433", "subset": "FinQA", "score": 100, "value": 18.135764944275582, "flags": []}
+{"id": "tatqa_train_2800", "subset": "TAT-DQA", "score": 100, "value": 1554.8, "flags": []}
+{"id": "convfinqa_621", "subset": "ConvFinQA", "score": 100, "value": 783486.0, "flags": []}
+{"id": "convfinqa_2584", "subset": "ConvFinQA", "score": 100, "value": 46.231108607903884, "flags": []}
+{"id": "tatqa_train_9015", "subset": "TAT-DQA", "score": 0, "value": 250000.0, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_3030", "subset": "ConvFinQA", "score": 0, "value": -29.1, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_1823", "subset": "ConvFinQA", "score": 0, "value": 1783.0, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_3725", "subset": "TAT-DQA", "score": 100, "value": 60.0, "flags": []}
+{"id": "finqa_train_1034", "subset": "FinQA", "score": 100, "value": 0.7545454545454545, "flags": []}
+{"id": "finqa_train_3352", "subset": "FinQA", "score": 50, "value": -48.0, "flags": ["source scale missing"]}
+{"id": "tatqa_train_3539", "subset": "TAT-DQA", "score": 50, "value": 2347628.0, "flags": ["calculation reversed the source sign"]}
+{"id": "finqa_dev_518", "subset": "FinQA", "score": 0, "value": 148.46955389124062, "flags": ["year column mismatch"]}
+{"id": "finqa_dev_578", "subset": "FinQA", "score": 0, "value": -26.0, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_2712", "subset": "ConvFinQA", "score": 25, "value": 19.771105253005853, "flags": ["row label unconfirmed", "year column mismatch"]}
+{"id": "convfinqa_1677", "subset": "ConvFinQA", "score": 100, "value": 638.56, "flags": []}
+{"id": "convfinqa_357", "subset": "ConvFinQA", "score": 50, "value": 962.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_3216", "subset": "FinQA", "score": 50, "value": 9.021601016518424, "flags": ["unsupported input or constant"]}
+{"id": "finqa_train_1346", "subset": "FinQA", "score": 50, "value": 11976.0, "flags": ["mixed scales need conversion review", "unsupported input or constant"]}
+{"id": "tatqa_train_260", "subset": "TAT-DQA", "score": 100, "value": 661.0, "flags": []}
+{"id": "convfinqa_244", "subset": "ConvFinQA", "score": 100, "value": 9.6, "flags": []}
+{"id": "finqa_train_1530", "subset": "FinQA", "score": 100, "value": 2.443881245474294, "flags": []}
+{"id": "finqa_train_2144", "subset": "FinQA", "score": 100, "value": 80.67226890756302, "flags": []}
+{"id": "tatqa_dev_11173", "subset": "TAT-DQA", "score": 50, "value": 111845.0, "flags": ["scale unconfirmed"]}
+{"id": "finqa_train_3813", "subset": "FinQA", "score": 100, "value": 95.80000000000001, "flags": []}
+{"id": "tatqa_dev_10817", "subset": "TAT-DQA", "score": 100, "value": 40.19999999999999, "flags": []}
+{"id": "convfinqa_1493", "subset": "ConvFinQA", "score": 0, "value": 22.858796296296298, "flags": ["row label unconfirmed"]}
+{"id": "finqa_train_5132", "subset": "FinQA", "score": 38, "value": -26.159999999999997, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_1117", "subset": "ConvFinQA", "score": 50, "value": 21480.0, "flags": ["scale mismatch"]}
+{"id": "convfinqa_3314", "subset": "ConvFinQA", "score": 100, "value": 8.5, "flags": []}
+{"id": "finqa_train_5811", "subset": "FinQA", "score": 100, "value": 17.106116274043657, "flags": []}
+{"id": "convfinqa_1165", "subset": "ConvFinQA", "score": 25, "value": -2269.4000000000005, "flags": ["sign mismatch"]}
+{"id": "finqa_train_3295", "subset": "FinQA", "score": 100, "value": 56.35910224438903, "flags": []}
+{"id": "finqa_train_2311", "subset": "FinQA", "score": 100, "value": 12.5, "flags": []}
+{"id": "finqa_train_4136", "subset": "FinQA", "score": 0, "value": 29.6218487394958, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_7005", "subset": "TAT-DQA", "score": 100, "value": 2019.0, "flags": []}
+{"id": "tatqa_train_1484", "subset": "TAT-DQA", "score": 100, "value": 6.3, "flags": []}
+{"id": "finqa_train_1621", "subset": "FinQA", "score": 0, "value": 20.0, "flags": ["period unconfirmed"]}
+{"id": "convfinqa_625", "subset": "ConvFinQA", "score": 100, "value": 1251628.0, "flags": []}
+{"id": "finqa_train_6153", "subset": "FinQA", "score": 100, "value": 6.405959031657356, "flags": []}
+{"id": "tatqa_dev_11338", "subset": "TAT-DQA", "score": 0, "value": -3.0, "flags": ["row label unconfirmed"]}
+{"id": "convfinqa_1822", "subset": "ConvFinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "convfinqa_2589", "subset": "ConvFinQA", "score": 100, "value": 15.0, "flags": []}
+{"id": "finqa_train_2547", "subset": "FinQA", "score": 0, "value": 4.046912210876586, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_568", "subset": "ConvFinQA", "score": 100, "value": 73597.0, "flags": []}
+{"id": "finqa_train_3682", "subset": "FinQA", "score": 100, "value": 70498165.44, "flags": []}
+{"id": "tatqa_dev_10458", "subset": "TAT-DQA", "score": 100, "value": 239275.0, "flags": []}
+{"id": "finqa_train_4953", "subset": "FinQA", "score": 25, "value": 3421.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_5577", "subset": "FinQA", "score": 100, "value": 41.274817136886085, "flags": []}
+{"id": "convfinqa_1276", "subset": "ConvFinQA", "score": 50, "value": 4916.0, "flags": ["source scale missing"]}
+{"id": "tatqa_dev_10882", "subset": "TAT-DQA", "score": 100, "value": 29817.0, "flags": []}
+{"id": "tatqa_train_1471", "subset": "TAT-DQA", "score": 100, "value": 35.58313673197251, "flags": []}
+{"id": "convfinqa_1055", "subset": "ConvFinQA", "score": 0, "value": -12746.0, "flags": ["row label unconfirmed"]}
+{"id": "finqa_train_4009", "subset": "FinQA", "score": 100, "value": 297.44, "flags": []}
+{"id": "finqa_train_5541", "subset": "FinQA", "score": 25, "value": 27736584.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_999", "subset": "TAT-DQA", "score": 100, "value": 64.0, "flags": []}
+{"id": "tatqa_train_5227", "subset": "TAT-DQA", "score": 100, "value": 212628.0, "flags": []}
+{"id": "convfinqa_3445", "subset": "ConvFinQA", "score": 0, "value": 822690.0, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_451", "subset": "TAT-DQA", "score": 100, "value": 0.5, "flags": []}
+{"id": "finqa_train_2477", "subset": "FinQA", "score": 50, "value": 2414.8606811145514, "flags": ["mixed scales in percentage calculation", "unsupported input or constant"]}
+{"id": "tatqa_dev_11120", "subset": "TAT-DQA", "score": 50, "value": 2018.0, "flags": ["unsupported input or constant"]}
+{"id": "tatqa_train_1737", "subset": "TAT-DQA", "score": 0, "value": 3.8333333333333335, "flags": ["period unconfirmed"]}
+{"id": "tatqa_train_7143", "subset": "TAT-DQA", "score": 40, "value": 81.6, "flags": ["year column mismatch"]}
+{"id": "convfinqa_1046", "subset": "ConvFinQA", "score": 100, "value": 2140511.0, "flags": []}
+{"id": "convfinqa_3375", "subset": "ConvFinQA", "score": 25, "value": 34.922377887163954, "flags": ["row label unconfirmed"]}
+{"id": "convfinqa_1116", "subset": "ConvFinQA", "score": 100, "value": 239.0, "flags": []}
+{"id": "tatqa_train_6144", "subset": "TAT-DQA", "score": 100, "value": 1.2, "flags": []}
+{"id": "tatqa_train_1023", "subset": "TAT-DQA", "score": 0, "value": 40.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_4655", "subset": "FinQA", "score": 100, "value": 37553.0, "flags": []}
+{"id": "tatqa_train_6538", "subset": "TAT-DQA", "score": 0, "value": 18408588.96, "flags": ["period unconfirmed", "sign mismatch"]}
+{"id": "convfinqa_520", "subset": "ConvFinQA", "score": 100, "value": 83.0, "flags": []}
+{"id": "convfinqa_1282", "subset": "ConvFinQA", "score": 100, "value": 5.0, "flags": []}
+{"id": "tatqa_train_8683", "subset": "TAT-DQA", "score": 50, "value": 316028.5, "flags": ["source scale missing"]}
+{"id": "convfinqa_3", "subset": "ConvFinQA", "score": 100, "value": -24.049999999999997, "flags": []}
+{"id": "tatqa_train_4914", "subset": "TAT-DQA", "score": 100, "value": 5969.0, "flags": []}
+{"id": "finqa_train_5823", "subset": "FinQA", "score": 100, "value": 27.586206896551722, "flags": []}
+{"id": "convfinqa_2041", "subset": "ConvFinQA", "score": 100, "value": 16.157205240174672, "flags": []}
+{"id": "tatqa_dev_10461", "subset": "TAT-DQA", "score": 100, "value": 6.523924406915962, "flags": []}
+{"id": "convfinqa_2102", "subset": "ConvFinQA", "score": 50, "value": 22748.0, "flags": ["source scale missing"]}
+{"id": "convfinqa_2515", "subset": "ConvFinQA", "score": 0, "value": 2.25, "flags": ["ambiguous figure", "period unconfirmed", "unsupported input or constant"]}
+{"id": "finqa_train_4904", "subset": "FinQA", "score": 100, "value": 56.19868775235531, "flags": []}
+{"id": "convfinqa_1286", "subset": "ConvFinQA", "score": 0, "value": 6117.0, "flags": ["row label unconfirmed"]}
+{"id": "convfinqa_2089", "subset": "ConvFinQA", "score": 100, "value": 89.0, "flags": []}
+{"id": "convfinqa_1978", "subset": "ConvFinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_dev_197", "subset": "FinQA", "score": 50, "value": 72.09302325581396, "flags": ["unsupported input or constant"]}
+{"id": "convfinqa_1284", "subset": "ConvFinQA", "score": 0, "value": 52253.0, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_1175", "subset": "TAT-DQA", "score": 100, "value": 2.51, "flags": []}
+{"id": "tatqa_train_179", "subset": "TAT-DQA", "score": 100, "value": 1569.0, "flags": []}
+{"id": "convfinqa_222", "subset": "ConvFinQA", "score": 50, "value": 95.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_1822", "subset": "FinQA", "score": 17, "value": 3.3173480990754936, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_1573", "subset": "TAT-DQA", "score": 100, "value": 2493.0, "flags": []}
+{"id": "finqa_dev_214", "subset": "FinQA", "score": 25, "value": 0.15145659516936846, "flags": ["row label unconfirmed", "year column mismatch"]}
+{"id": "tatqa_train_6548", "subset": "TAT-DQA", "score": 100, "value": 172.0, "flags": []}
+{"id": "finqa_train_3129", "subset": "FinQA", "score": 50, "value": 5.516129032258065, "flags": ["unsupported input or constant"]}
+{"id": "convfinqa_107", "subset": "ConvFinQA", "score": 100, "value": 6101.0, "flags": []}
+{"id": "tatqa_dev_10700", "subset": "TAT-DQA", "score": 100, "value": 15.599999999999994, "flags": []}
+{"id": "convfinqa_2330", "subset": "ConvFinQA", "score": 50, "value": 6.25, "flags": ["scale conversion mismatch"]}
+{"id": "tatqa_dev_10341", "subset": "TAT-DQA", "score": 100, "value": 3.9389799635701204, "flags": []}
+{"id": "convfinqa_2740", "subset": "ConvFinQA", "score": 100, "value": -12.0, "flags": []}
+{"id": "tatqa_train_968", "subset": "TAT-DQA", "score": 100, "value": 56.745624039739475, "flags": []}
+{"id": "tatqa_train_18", "subset": "TAT-DQA", "score": 100, "value": 176308.0, "flags": []}
+{"id": "finqa_train_3755", "subset": "FinQA", "score": 100, "value": 80.96828046744575, "flags": []}
+{"id": "finqa_train_5072", "subset": "FinQA", "score": 100, "value": 9.592404648878704, "flags": []}
+{"id": "tatqa_train_2916", "subset": "TAT-DQA", "score": 100, "value": 85080.0, "flags": []}
+{"id": "finqa_train_1699", "subset": "FinQA", "score": 0, "value": 14.000000000000002, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_3155", "subset": "TAT-DQA", "score": 50, "value": 13385.0, "flags": ["source scale missing"]}
+{"id": "convfinqa_356", "subset": "ConvFinQA", "score": 0, "value": 22956.0, "flags": ["period unconfirmed"]}
+{"id": "finqa_train_4972", "subset": "FinQA", "score": 0, "value": 3.5, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_1726", "subset": "ConvFinQA", "score": 0, "value": 30009.0, "flags": ["row label unconfirmed"]}
+{"id": "finqa_train_1130", "subset": "FinQA", "score": 0, "value": -21.875000000000007, "flags": ["ambiguous figure"]}
+{"id": "tatqa_dev_10435", "subset": "TAT-DQA", "score": 0, "value": 4.0, "flags": ["ambiguous figure", "dash may mean zero or missing", "row label unconfirmed"]}
+{"id": "tatqa_train_7725", "subset": "TAT-DQA", "score": 100, "value": 1.4843670836194958, "flags": []}
+{"id": "convfinqa_2980", "subset": "ConvFinQA", "score": 100, "value": 70.0, "flags": []}
+{"id": "tatqa_train_1803", "subset": "TAT-DQA", "score": 0, "value": 1509.0, "flags": ["year column mismatch"]}
+{"id": "finqa_dev_609", "subset": "FinQA", "score": 50, "value": 3839.0, "flags": ["mixed scales need conversion review"]}
+{"id": "finqa_train_2910", "subset": "FinQA", "score": 0, "value": 11736.6, "flags": ["period unconfirmed"]}
+{"id": "finqa_train_5764", "subset": "FinQA", "score": 100, "value": -4.0390590324012425, "flags": []}
+{"id": "convfinqa_3035", "subset": "ConvFinQA", "score": 100, "value": 43966095.94, "flags": []}
+{"id": "tatqa_train_6747", "subset": "TAT-DQA", "score": 50, "value": -0.8000000000000003, "flags": ["source scale missing"]}
+{"id": "tatqa_train_3974", "subset": "TAT-DQA", "score": 0, "value": 1423.0, "flags": ["row label unconfirmed", "source scale missing"]}
+{"id": "convfinqa_1992", "subset": "ConvFinQA", "score": 100, "value": 18.8, "flags": []}
+{"id": "tatqa_train_3823", "subset": "TAT-DQA", "score": 50, "value": -20988.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_1263", "subset": "FinQA", "score": 25, "value": 2.6000000000000014, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "tatqa_train_2883", "subset": "TAT-DQA", "score": 100, "value": -15.05, "flags": []}
+{"id": "tatqa_train_2801", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "convfinqa_1482", "subset": "ConvFinQA", "score": 100, "value": 67.0, "flags": []}
+{"id": "finqa_train_4431", "subset": "FinQA", "score": 25, "value": 20.0, "flags": ["period unconfirmed"]}
+{"id": "convfinqa_2147", "subset": "ConvFinQA", "score": 100, "value": 132.0, "flags": []}
+{"id": "tatqa_train_6651", "subset": "TAT-DQA", "score": 25, "value": 3.88, "flags": ["period unconfirmed", "scale unconfirmed"]}
+{"id": "tatqa_train_5690", "subset": "TAT-DQA", "score": 25, "value": 8.108108108108109, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_2727", "subset": "ConvFinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_train_1785", "subset": "FinQA", "score": 100, "value": 11.899967521922703, "flags": []}
+{"id": "finqa_train_3197", "subset": "FinQA", "score": 0, "value": 22.246366969985072, "flags": ["row label unconfirmed"]}
+{"id": "finqa_train_2569", "subset": "FinQA", "score": 100, "value": 462.1, "flags": []}
+{"id": "convfinqa_1001", "subset": "ConvFinQA", "score": 100, "value": -479.0, "flags": []}
+{"id": "finqa_train_5716", "subset": "FinQA", "score": 17, "value": 5990.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_dev_10215", "subset": "TAT-DQA", "score": 17, "value": 1284.0, "flags": ["sign mismatch"]}
+{"id": "convfinqa_1405", "subset": "ConvFinQA", "score": 100, "value": 57.400000000000006, "flags": []}
+{"id": "tatqa_train_596", "subset": "TAT-DQA", "score": 50, "value": 2230.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_4619", "subset": "FinQA", "score": 100, "value": 2.832412049535073, "flags": []}
+{"id": "finqa_train_1375", "subset": "FinQA", "score": 100, "value": 37.102900552486176, "flags": []}
+{"id": "convfinqa_389", "subset": "ConvFinQA", "score": 100, "value": 200.0, "flags": []}
+{"id": "convfinqa_1504", "subset": "ConvFinQA", "score": 50, "value": 4.19, "flags": ["percentage source unconfirmed"]}
+{"id": "finqa_train_4661", "subset": "FinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "tatqa_train_3094", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "tatqa_train_2453", "subset": "TAT-DQA", "score": 100, "value": 50.19999999999999, "flags": []}
+{"id": "tatqa_train_7169", "subset": "TAT-DQA", "score": 0, "value": 32.74647887323944, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_4172", "subset": "TAT-DQA", "score": 0, "value": 65.8, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_4731", "subset": "TAT-DQA", "score": 100, "value": 2.1, "flags": []}
+{"id": "finqa_dev_129", "subset": "FinQA", "score": 0, "value": 2.533333333333333, "flags": ["ambiguous figure"]}
+{"id": "tatqa_dev_11031", "subset": "TAT-DQA", "score": 100, "value": 12.018619967679314, "flags": []}
+{"id": "tatqa_train_398", "subset": "TAT-DQA", "score": 0, "value": -8709.0, "flags": ["row label unconfirmed", "source scale missing"]}
+{"id": "tatqa_dev_10759", "subset": "TAT-DQA", "score": 100, "value": -12.035251996695125, "flags": []}
+{"id": "finqa_train_2686", "subset": "FinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_dev_637", "subset": "FinQA", "score": 25, "value": 1145.0, "flags": ["year column mismatch"]}
+{"id": "convfinqa_3260", "subset": "ConvFinQA", "score": 100, "value": 0.10000000000000009, "flags": []}
+{"id": "tatqa_train_3761", "subset": "TAT-DQA", "score": 100, "value": -232.0, "flags": []}
+{"id": "finqa_train_837", "subset": "FinQA", "score": 100, "value": 1386.0, "flags": []}
+{"id": "convfinqa_3102", "subset": "ConvFinQA", "score": 0, "value": 5583333.0, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "finqa_train_5426", "subset": "FinQA", "score": 100, "value": 1195.0, "flags": []}
+{"id": "convfinqa_1345", "subset": "ConvFinQA", "score": 100, "value": 255.0, "flags": []}
+{"id": "convfinqa_1173", "subset": "ConvFinQA", "score": 100, "value": 20776.0, "flags": []}
+{"id": "convfinqa_1413", "subset": "ConvFinQA", "score": 100, "value": 1.4435943320429478, "flags": []}
+{"id": "convfinqa_350", "subset": "ConvFinQA", "score": 100, "value": 319.0, "flags": []}
+{"id": "finqa_dev_15", "subset": "FinQA", "score": 100, "value": 34.01112603107616, "flags": []}
+{"id": "convfinqa_1253", "subset": "ConvFinQA", "score": 100, "value": 317.2, "flags": []}
+{"id": "finqa_train_917", "subset": "FinQA", "score": 100, "value": 4.8371984071211145, "flags": []}
+{"id": "tatqa_train_8666", "subset": "TAT-DQA", "score": 50, "value": 12555.333333333334, "flags": ["scale conversion unconfirmed"]}
+{"id": "tatqa_train_3105", "subset": "TAT-DQA", "score": 100, "value": 27.0, "flags": []}
+{"id": "convfinqa_2220", "subset": "ConvFinQA", "score": 100, "value": 4877.0, "flags": []}
+{"id": "convfinqa_1949", "subset": "ConvFinQA", "score": 0, "value": 1.9, "flags": ["row label unconfirmed", "scale unconfirmed"]}
+{"id": "tatqa_train_7694", "subset": "TAT-DQA", "score": 50, "value": 654.4, "flags": ["source scale missing"]}
+{"id": "convfinqa_3159", "subset": "ConvFinQA", "score": 25, "value": 471.2, "flags": ["ambiguous figure"]}
+{"id": "tatqa_dev_11111", "subset": "TAT-DQA", "score": 50, "value": -168.0, "flags": ["source scale missing", "unsupported input or constant"]}
+{"id": "tatqa_train_8272", "subset": "TAT-DQA", "score": 25, "value": -339.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_7632", "subset": "TAT-DQA", "score": 100, "value": 4.7, "flags": []}
+{"id": "tatqa_train_7036", "subset": "TAT-DQA", "score": 0, "value": 2019.0, "flags": ["period unconfirmed"]}
+{"id": "finqa_train_2331", "subset": "FinQA", "score": 50, "value": 250.0, "flags": ["scale conversion mismatch"]}
+{"id": "tatqa_train_297", "subset": "TAT-DQA", "score": 50, "value": 15731.0, "flags": ["source scale missing"]}
+{"id": "tatqa_train_5519", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "convfinqa_1153", "subset": "ConvFinQA", "score": 100, "value": 18997.0, "flags": []}
+{"id": "tatqa_train_5609", "subset": "TAT-DQA", "score": 50, "value": 1618.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_1938", "subset": "FinQA", "score": 0, "value": 0.0, "flags": ["no cited inputs", "unsupported input or constant"]}
+{"id": "convfinqa_1883", "subset": "ConvFinQA", "score": 100, "value": 161272.0, "flags": []}
+{"id": "tatqa_train_544", "subset": "TAT-DQA", "score": 100, "value": 1085.0, "flags": []}
+{"id": "convfinqa_1255", "subset": "ConvFinQA", "score": 100, "value": 8606.0, "flags": []}
+{"id": "finqa_train_5820", "subset": "FinQA", "score": 100, "value": 0.7799999999999994, "flags": []}
+{"id": "tatqa_train_8354", "subset": "TAT-DQA", "score": 100, "value": 6.010862724072822, "flags": []}
+{"id": "convfinqa_1749", "subset": "ConvFinQA", "score": 100, "value": -41.0, "flags": []}
+{"id": "finqa_train_3551", "subset": "FinQA", "score": 100, "value": 0.27633289986996096, "flags": []}
+{"id": "convfinqa_3188", "subset": "ConvFinQA", "score": 100, "value": 13.73, "flags": []}
+{"id": "convfinqa_553", "subset": "ConvFinQA", "score": 100, "value": 512.0, "flags": []}
+{"id": "tatqa_train_2219", "subset": "TAT-DQA", "score": 100, "value": -14.285714285714283, "flags": []}
+{"id": "finqa_train_2656", "subset": "FinQA", "score": 25, "value": 44.26705370101596, "flags": ["ambiguous figure"]}
+{"id": "tatqa_dev_10438", "subset": "TAT-DQA", "score": 8, "value": 1.5, "flags": ["ambiguous figure", "dash may mean zero or missing", "row label unconfirmed"]}
+{"id": "convfinqa_1383", "subset": "ConvFinQA", "score": 100, "value": 20.5, "flags": []}
+{"id": "finqa_dev_761", "subset": "FinQA", "score": 100, "value": 0.7916941331575478, "flags": []}
+{"id": "convfinqa_1530", "subset": "ConvFinQA", "score": 50, "value": 68.0, "flags": ["source scale missing"]}
+{"id": "convfinqa_1434", "subset": "ConvFinQA", "score": 100, "value": 78.53, "flags": []}
+{"id": "finqa_train_1755", "subset": "FinQA", "score": 0, "value": 93000.0, "flags": ["period unconfirmed"]}
+{"id": "convfinqa_1783", "subset": "ConvFinQA", "score": 25, "value": 52.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_1001", "subset": "TAT-DQA", "score": 100, "value": 20.45929018789144, "flags": []}
+{"id": "convfinqa_1590", "subset": "ConvFinQA", "score": 100, "value": 384.0, "flags": []}
+{"id": "tatqa_dev_10697", "subset": "TAT-DQA", "score": 100, "value": 52.0, "flags": []}
+{"id": "tatqa_train_7697", "subset": "TAT-DQA", "score": 50, "value": 639.0999999999999, "flags": ["source scale missing"]}
+{"id": "finqa_train_2147", "subset": "FinQA", "score": 0, "value": 0.1999999999999993, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_3246", "subset": "ConvFinQA", "score": 100, "value": 932.0, "flags": []}
+{"id": "convfinqa_2870", "subset": "ConvFinQA", "score": 100, "value": 2169720.0, "flags": []}
+{"id": "tatqa_train_8349", "subset": "TAT-DQA", "score": 100, "value": 795.0, "flags": []}
+{"id": "tatqa_dev_11108", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "tatqa_train_4191", "subset": "TAT-DQA", "score": 0, "value": 15.799999999999997, "flags": ["ambiguous figure", "source scale missing"]}
+{"id": "finqa_train_2862", "subset": "FinQA", "score": 100, "value": 100.0, "flags": []}
+{"id": "convfinqa_108", "subset": "ConvFinQA", "score": 25, "value": 113069426.76, "flags": ["row label unconfirmed"]}
+{"id": "finqa_train_2539", "subset": "FinQA", "score": 100, "value": 1.0211871961102108, "flags": []}
+{"id": "convfinqa_1678", "subset": "ConvFinQA", "score": 100, "value": 25655931.0, "flags": []}
+{"id": "finqa_train_1178", "subset": "FinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_dev_94", "subset": "FinQA", "score": 100, "value": 16.734693877551027, "flags": []}
+{"id": "finqa_train_2008", "subset": "FinQA", "score": 100, "value": 35.79708828959715, "flags": []}
+{"id": "convfinqa_3380", "subset": "ConvFinQA", "score": 25, "value": 18.432929177850507, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_7583", "subset": "TAT-DQA", "score": 100, "value": -6.7, "flags": []}
+{"id": "tatqa_train_465", "subset": "TAT-DQA", "score": 100, "value": 1.7395506160908543, "flags": []}
+{"id": "tatqa_train_4376", "subset": "TAT-DQA", "score": 100, "value": 9.5, "flags": []}
+{"id": "tatqa_dev_11284", "subset": "TAT-DQA", "score": 100, "value": 25.390521577971935, "flags": []}
+{"id": "convfinqa_2998", "subset": "ConvFinQA", "score": 50, "value": 709.0, "flags": ["requested scale differs from answer"]}
+{"id": "tatqa_train_6481", "subset": "TAT-DQA", "score": 100, "value": 471.1, "flags": []}
+{"id": "convfinqa_2628", "subset": "ConvFinQA", "score": 0, "value": 52.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_6158", "subset": "TAT-DQA", "score": 100, "value": 272.8571428571429, "flags": []}
+{"id": "tatqa_train_107", "subset": "TAT-DQA", "score": 100, "value": 171.08969607116381, "flags": []}
+{"id": "tatqa_train_5351", "subset": "TAT-DQA", "score": 50, "value": 168.0, "flags": ["source scale missing"]}
+{"id": "tatqa_train_4533", "subset": "TAT-DQA", "score": 0, "value": 84.26766625017355, "flags": ["ambiguous figure", "period unconfirmed"]}
+{"id": "convfinqa_1072", "subset": "ConvFinQA", "score": 0, "value": 1.125, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_5327", "subset": "FinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "convfinqa_1495", "subset": "ConvFinQA", "score": 100, "value": 1.4100000000000001, "flags": []}
+{"id": "convfinqa_3270", "subset": "ConvFinQA", "score": 100, "value": 37.81, "flags": []}
+{"id": "finqa_dev_194", "subset": "FinQA", "score": 100, "value": 4.183266932270916, "flags": []}
+{"id": "convfinqa_106", "subset": "ConvFinQA", "score": 100, "value": 1923.0, "flags": []}
+{"id": "tatqa_train_8079", "subset": "TAT-DQA", "score": 100, "value": 1.5, "flags": []}
+{"id": "finqa_train_5084", "subset": "FinQA", "score": 100, "value": 41.33312071439962, "flags": []}
+{"id": "tatqa_train_6996", "subset": "TAT-DQA", "score": 25, "value": 35000.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_1870", "subset": "TAT-DQA", "score": 0, "value": 9665.0, "flags": ["ambiguous figure", "calculation reversed the source sign"]}
+{"id": "tatqa_train_7158", "subset": "TAT-DQA", "score": 100, "value": 1742.9, "flags": []}
+{"id": "tatqa_dev_11336", "subset": "TAT-DQA", "score": 0, "value": 138.0, "flags": ["row label unconfirmed"]}
+{"id": "convfinqa_247", "subset": "ConvFinQA", "score": 100, "value": 211.0, "flags": []}
+{"id": "convfinqa_2827", "subset": "ConvFinQA", "score": 100, "value": -21.153846153846164, "flags": []}
+{"id": "finqa_train_4740", "subset": "FinQA", "score": 0, "value": 5.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_2099", "subset": "FinQA", "score": 100, "value": 15.103062282534472, "flags": []}
+{"id": "finqa_train_5587", "subset": "FinQA", "score": 0, "value": -5.411350637923454, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_2132", "subset": "ConvFinQA", "score": 100, "value": 31.3, "flags": []}
+{"id": "finqa_dev_739", "subset": "FinQA", "score": 100, "value": 18068.83365200765, "flags": []}
+{"id": "tatqa_train_69", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_dev_101", "subset": "FinQA", "score": 100, "value": 296048.0, "flags": []}
+{"id": "convfinqa_1263", "subset": "ConvFinQA", "score": 100, "value": 323.6, "flags": []}
+{"id": "tatqa_train_4370", "subset": "TAT-DQA", "score": 100, "value": -69.54715103259518, "flags": []}
+{"id": "convfinqa_149", "subset": "ConvFinQA", "score": 100, "value": 3859.0, "flags": []}
+{"id": "finqa_train_205", "subset": "FinQA", "score": 100, "value": 68.50000000000001, "flags": []}
+{"id": "finqa_train_6123", "subset": "FinQA", "score": 100, "value": 2.625, "flags": []}
+{"id": "convfinqa_2758", "subset": "ConvFinQA", "score": 50, "value": 2800.0, "flags": ["requested scale differs from answer"]}
+{"id": "finqa_dev_400", "subset": "FinQA", "score": 25, "value": 18.3, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "tatqa_train_4640", "subset": "TAT-DQA", "score": 100, "value": 10.2, "flags": []}
+{"id": "finqa_dev_429", "subset": "FinQA", "score": 25, "value": 10.497667185069986, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_1321", "subset": "TAT-DQA", "score": 0, "value": 2127.0, "flags": ["period unconfirmed", "source scale missing"]}
+{"id": "convfinqa_3187", "subset": "ConvFinQA", "score": 0, "value": 2032.0, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_3432", "subset": "ConvFinQA", "score": 25, "value": 9091.0, "flags": ["period unconfirmed"]}
+{"id": "convfinqa_2634", "subset": "ConvFinQA", "score": 25, "value": 310.0, "flags": ["period unconfirmed", "scale conversion unconfirmed"]}
+{"id": "finqa_train_4859", "subset": "FinQA", "score": 25, "value": 5.0, "flags": ["ambiguous figure", "period unconfirmed"]}
+{"id": "tatqa_train_5286", "subset": "TAT-DQA", "score": 100, "value": 2508.0, "flags": []}
+{"id": "tatqa_train_5622", "subset": "TAT-DQA", "score": 0, "value": 0.5, "flags": ["period unconfirmed"]}
+{"id": "convfinqa_1994", "subset": "ConvFinQA", "score": 25, "value": 40.0, "flags": ["row label unconfirmed"]}
+{"id": "convfinqa_218", "subset": "ConvFinQA", "score": 100, "value": 306.8, "flags": []}
+{"id": "finqa_train_6026", "subset": "FinQA", "score": 100, "value": 24.654356949499476, "flags": []}
+{"id": "convfinqa_875", "subset": "ConvFinQA", "score": 100, "value": 15370814.0, "flags": []}
+{"id": "finqa_dev_348", "subset": "FinQA", "score": 100, "value": 7.362216937235033, "flags": []}
+{"id": "convfinqa_173", "subset": "ConvFinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "tatqa_train_1028", "subset": "TAT-DQA", "score": 100, "value": -3.0127462340672073, "flags": []}
+{"id": "finqa_train_3948", "subset": "FinQA", "score": 25, "value": 2.01, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "convfinqa_1077", "subset": "ConvFinQA", "score": 50, "value": 5684.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_5160", "subset": "FinQA", "score": 50, "value": 5.405405405405405, "flags": ["unsupported input or constant"]}
+{"id": "convfinqa_6", "subset": "ConvFinQA", "score": 25, "value": 0.5, "flags": ["ambiguous figure"]}
+{"id": "finqa_dev_158", "subset": "FinQA", "score": 100, "value": 0.4553388479927146, "flags": []}
+{"id": "finqa_train_2396", "subset": "FinQA", "score": 100, "value": 37.803320561941256, "flags": []}
+{"id": "finqa_dev_666", "subset": "FinQA", "score": 100, "value": -58.620689655172406, "flags": []}
+{"id": "finqa_dev_230", "subset": "FinQA", "score": 0, "value": 1393.0, "flags": ["ambiguous figure", "period unconfirmed", "source scale missing"]}
+{"id": "convfinqa_1827", "subset": "ConvFinQA", "score": 100, "value": 5320.0, "flags": []}
+{"id": "convfinqa_2572", "subset": "ConvFinQA", "score": 0, "value": 1134.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_dev_417", "subset": "FinQA", "score": 0, "value": 1495.939, "flags": ["row label unconfirmed", "scale conversion unconfirmed"]}
+{"id": "convfinqa_1318", "subset": "ConvFinQA", "score": 50, "value": 5679.0, "flags": ["source scale missing"]}
+{"id": "convfinqa_2801", "subset": "ConvFinQA", "score": 100, "value": 48259.0, "flags": []}
+{"id": "finqa_dev_877", "subset": "FinQA", "score": 100, "value": 11.710000000000008, "flags": []}
+{"id": "finqa_dev_715", "subset": "FinQA", "score": 100, "value": 87.67123287671234, "flags": []}
+{"id": "convfinqa_2995", "subset": "ConvFinQA", "score": 0, "value": -606.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_6658", "subset": "TAT-DQA", "score": 50, "value": 109.66666666666667, "flags": ["source scale missing"]}
+{"id": "tatqa_dev_10957", "subset": "TAT-DQA", "score": 100, "value": 144.0, "flags": []}
+{"id": "tatqa_train_6909", "subset": "TAT-DQA", "score": 100, "value": 4.0, "flags": []}
+{"id": "convfinqa_3025", "subset": "ConvFinQA", "score": 50, "value": 30.0, "flags": ["scale mismatch"]}
+{"id": "finqa_train_989", "subset": "FinQA", "score": 25, "value": -462.3728813559322, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_3630", "subset": "FinQA", "score": 50, "value": 1.68, "flags": ["unsupported input or constant"]}
+{"id": "tatqa_train_7208", "subset": "TAT-DQA", "score": 100, "value": 93654.0, "flags": []}
+{"id": "convfinqa_1556", "subset": "ConvFinQA", "score": 100, "value": -33.401221995926676, "flags": []}
+{"id": "finqa_train_2322", "subset": "FinQA", "score": 25, "value": 0.20271595073452742, "flags": ["ambiguous figure", "year column mismatch"]}
+{"id": "convfinqa_1922", "subset": "ConvFinQA", "score": 100, "value": 35.8, "flags": []}
+{"id": "tatqa_train_4410", "subset": "TAT-DQA", "score": 100, "value": 161149.0, "flags": []}
+{"id": "finqa_train_608", "subset": "FinQA", "score": 0, "value": 159126241.87145558, "flags": ["row label unconfirmed", "unsupported input or constant"]}
+{"id": "tatqa_train_7317", "subset": "TAT-DQA", "score": 50, "value": 240271.0, "flags": ["source scale missing"]}
+{"id": "finqa_dev_24", "subset": "FinQA", "score": 0, "value": 275.56583479926894, "flags": ["row label unconfirmed"]}
+{"id": "convfinqa_3327", "subset": "ConvFinQA", "score": 100, "value": 8.200000000000003, "flags": []}
+{"id": "convfinqa_3396", "subset": "ConvFinQA", "score": 100, "value": -633.0, "flags": []}
+{"id": "convfinqa_1299", "subset": "ConvFinQA", "score": 100, "value": 283.0, "flags": []}
+{"id": "tatqa_train_7625", "subset": "TAT-DQA", "score": 50, "value": -43.717120096197206, "flags": ["unsupported input or constant"]}
+{"id": "tatqa_train_6841", "subset": "TAT-DQA", "score": 0, "value": 10200.0, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_2531", "subset": "ConvFinQA", "score": 100, "value": 48.0, "flags": []}
+{"id": "convfinqa_1926", "subset": "ConvFinQA", "score": 25, "value": 29.499999999999986, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_1669", "subset": "FinQA", "score": 50, "value": 12.0, "flags": ["unsupported input or constant"]}
+{"id": "convfinqa_2611", "subset": "ConvFinQA", "score": 25, "value": 259.0, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_946", "subset": "ConvFinQA", "score": 100, "value": 11.329999999999998, "flags": []}
+{"id": "finqa_dev_207", "subset": "FinQA", "score": 0, "value": 50.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_dev_655", "subset": "FinQA", "score": 25, "value": 12182.857142857143, "flags": ["ambiguous figure", "source scale missing", "unsupported input or constant"]}
+{"id": "convfinqa_1522", "subset": "ConvFinQA", "score": 100, "value": 325.0, "flags": []}
+{"id": "convfinqa_2616", "subset": "ConvFinQA", "score": 0, "value": 914372.0, "flags": ["ambiguous figure"]}
+{"id": "tatqa_dev_11237", "subset": "TAT-DQA", "score": 100, "value": 15.9, "flags": []}
+{"id": "convfinqa_433", "subset": "ConvFinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_train_4968", "subset": "FinQA", "score": 0, "value": -15.7, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_4851", "subset": "FinQA", "score": 100, "value": -7.699999999999989, "flags": []}
+{"id": "tatqa_train_6611", "subset": "TAT-DQA", "score": 0, "value": -80.42105263157895, "flags": ["sign mismatch"]}
+{"id": "tatqa_train_7213", "subset": "TAT-DQA", "score": 100, "value": 126.0, "flags": []}
+{"id": "convfinqa_100", "subset": "ConvFinQA", "score": 25, "value": 502.08000000000004, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_5752", "subset": "FinQA", "score": 0, "value": -12.0, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_747", "subset": "ConvFinQA", "score": 50, "value": 12100.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_1369", "subset": "FinQA", "score": 100, "value": 15.2681660899654, "flags": []}
+{"id": "convfinqa_956", "subset": "ConvFinQA", "score": 100, "value": 0.5599886007409518, "flags": []}
+{"id": "convfinqa_240", "subset": "ConvFinQA", "score": 100, "value": 6.400000000000002, "flags": []}
+{"id": "finqa_dev_590", "subset": "FinQA", "score": 17, "value": 1891.1666666666667, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_134", "subset": "ConvFinQA", "score": 0, "value": 3.8461538461538463, "flags": ["ambiguous figure", "percentage reported as a number", "unsupported input or constant"]}
+{"id": "finqa_train_623", "subset": "FinQA", "score": 33, "value": 69.33333333333333, "flags": ["ambiguous figure", "source scale missing"]}
+{"id": "finqa_train_4821", "subset": "FinQA", "score": 50, "value": 10.887024808138497, "flags": ["mixed scales need conversion review", "unsupported input or constant"]}
+{"id": "finqa_train_4604", "subset": "FinQA", "score": 100, "value": 15.32258064516129, "flags": []}
+{"id": "finqa_train_3759", "subset": "FinQA", "score": 100, "value": 454545.45454545453, "flags": []}
+{"id": "convfinqa_1517", "subset": "ConvFinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "tatqa_train_7118", "subset": "TAT-DQA", "score": 100, "value": 149215.0, "flags": []}
+{"id": "finqa_train_4116", "subset": "FinQA", "score": 100, "value": 12.904181700918615, "flags": []}
+{"id": "convfinqa_723", "subset": "ConvFinQA", "score": 100, "value": 1139586.0, "flags": []}
+{"id": "convfinqa_1243", "subset": "ConvFinQA", "score": 100, "value": 1765510.0, "flags": []}
+{"id": "convfinqa_254", "subset": "ConvFinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "tatqa_train_1515", "subset": "TAT-DQA", "score": 25, "value": 6523.0, "flags": ["ambiguous figure", "source scale missing"]}
+{"id": "finqa_train_1795", "subset": "FinQA", "score": 50, "value": 2044020.0, "flags": ["unsupported input or constant"]}
+{"id": "finqa_train_1638", "subset": "FinQA", "score": 100, "value": 19.119657788673784, "flags": []}
+{"id": "tatqa_train_6644", "subset": "TAT-DQA", "score": 100, "value": -8.421226104152932, "flags": []}
+{"id": "tatqa_train_4933", "subset": "TAT-DQA", "score": 0, "value": 8.755126581437061, "flags": ["row label unconfirmed"]}
+{"id": "convfinqa_148", "subset": "ConvFinQA", "score": 100, "value": 58.333333333333336, "flags": []}
+{"id": "tatqa_train_4686", "subset": "TAT-DQA", "score": 100, "value": 0.6003546708656705, "flags": []}
+{"id": "finqa_train_2480", "subset": "FinQA", "score": 100, "value": 1250.6666666666667, "flags": []}
+{"id": "tatqa_train_3821", "subset": "TAT-DQA", "score": 100, "value": 37.272727272727266, "flags": []}
+{"id": "finqa_train_1693", "subset": "FinQA", "score": 0, "value": 12.050222018067684, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_8672", "subset": "TAT-DQA", "score": 50, "value": 41.73, "flags": ["scale unconfirmed"]}
+{"id": "tatqa_train_5631", "subset": "TAT-DQA", "score": 100, "value": 45.97982268419444, "flags": []}
+{"id": "finqa_train_523", "subset": "FinQA", "score": 100, "value": 12.37113402061856, "flags": []}
+{"id": "finqa_train_5188", "subset": "FinQA", "score": 100, "value": 126.0, "flags": []}
+{"id": "finqa_dev_827", "subset": "FinQA", "score": 100, "value": 54.42867281760113, "flags": []}
+{"id": "finqa_train_5896", "subset": "FinQA", "score": 40, "value": 988000.0, "flags": ["period unconfirmed"]}
+{"id": "finqa_dev_387", "subset": "FinQA", "score": 100, "value": 34.98833411105926, "flags": []}
+{"id": "tatqa_train_4952", "subset": "TAT-DQA", "score": 100, "value": 9.0, "flags": []}
+{"id": "finqa_train_3103", "subset": "FinQA", "score": 100, "value": 2.8100000000000023, "flags": []}
+{"id": "tatqa_dev_10950", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_train_4554", "subset": "FinQA", "score": 100, "value": 148.38878244208325, "flags": []}
+{"id": "finqa_train_4636", "subset": "FinQA", "score": 17, "value": 7.4, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_1259", "subset": "ConvFinQA", "score": 100, "value": 89.0, "flags": []}
+{"id": "finqa_train_1147", "subset": "FinQA", "score": 100, "value": 0.26669574873096447, "flags": []}
+{"id": "convfinqa_424", "subset": "ConvFinQA", "score": 100, "value": 103.73, "flags": []}
+{"id": "convfinqa_2278", "subset": "ConvFinQA", "score": 0, "value": 6180.0, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_3188", "subset": "TAT-DQA", "score": 50, "value": 59830.0, "flags": ["source scale missing"]}
+{"id": "tatqa_train_5093", "subset": "TAT-DQA", "score": 50, "value": 4078.0, "flags": ["source scale missing"]}
+{"id": "convfinqa_1716", "subset": "ConvFinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "convfinqa_3348", "subset": "ConvFinQA", "score": 0, "value": 1170.0, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_4687", "subset": "TAT-DQA", "score": 100, "value": 2018.0, "flags": []}
+{"id": "tatqa_train_1874", "subset": "TAT-DQA", "score": 0, "value": 14443.0, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_5912", "subset": "TAT-DQA", "score": 100, "value": 75.576092036256, "flags": []}
+{"id": "finqa_train_3811", "subset": "FinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_train_3125", "subset": "FinQA", "score": 25, "value": 0.025, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "tatqa_train_2704", "subset": "TAT-DQA", "score": 100, "value": 1, "flags": []}
+{"id": "tatqa_train_5722", "subset": "TAT-DQA", "score": 25, "value": 2.25, "flags": ["sign mismatch", "unsupported input or constant"]}
+{"id": "finqa_train_4678", "subset": "FinQA", "score": 100, "value": 1366.0, "flags": []}
+{"id": "finqa_train_5021", "subset": "FinQA", "score": 50, "value": 6.0, "flags": ["scale unconfirmed"]}
+{"id": "convfinqa_2386", "subset": "ConvFinQA", "score": 100, "value": -28.0, "flags": []}
+{"id": "tatqa_train_1284", "subset": "TAT-DQA", "score": 100, "value": 40565.0, "flags": []}
+{"id": "tatqa_train_41", "subset": "TAT-DQA", "score": 100, "value": 57.0, "flags": []}
+{"id": "convfinqa_895", "subset": "ConvFinQA", "score": 50, "value": 2856.0, "flags": ["source scale missing"]}
+{"id": "tatqa_dev_10920", "subset": "TAT-DQA", "score": 0, "value": 1082.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_2127", "subset": "FinQA", "score": 25, "value": 1.0871191288087119, "flags": ["row label unconfirmed"]}
+{"id": "finqa_dev_830", "subset": "FinQA", "score": 25, "value": 12.123241148199059, "flags": ["row label unconfirmed"]}
+{"id": "finqa_train_3188", "subset": "FinQA", "score": 100, "value": 1173.0, "flags": []}
+{"id": "convfinqa_977", "subset": "ConvFinQA", "score": 0, "value": 99.0, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_2530", "subset": "ConvFinQA", "score": 100, "value": 2008.2, "flags": []}
+{"id": "convfinqa_1912", "subset": "ConvFinQA", "score": 100, "value": 1733.0, "flags": []}
+{"id": "finqa_train_4041", "subset": "FinQA", "score": 50, "value": 41.49313029361576, "flags": ["mixed scales in percentage calculation", "unsupported input or constant"]}
+{"id": "convfinqa_3148", "subset": "ConvFinQA", "score": 100, "value": 2022.0, "flags": []}
+{"id": "finqa_train_973", "subset": "FinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "finqa_dev_576", "subset": "FinQA", "score": 50, "value": -600.0000000000001, "flags": ["scale conversion unconfirmed", "unsupported input or constant"]}
+{"id": "convfinqa_2312", "subset": "ConvFinQA", "score": 100, "value": 17.307513266921145, "flags": []}
+{"id": "convfinqa_2292", "subset": "ConvFinQA", "score": 100, "value": 2079.0, "flags": []}
+{"id": "convfinqa_936", "subset": "ConvFinQA", "score": 0, "value": 172.0, "flags": ["row label unconfirmed", "unsupported input or constant"]}
+{"id": "convfinqa_3399", "subset": "ConvFinQA", "score": 50, "value": 524.0, "flags": ["source scale missing"]}
+{"id": "convfinqa_1753", "subset": "ConvFinQA", "score": 100, "value": 34.96000000000001, "flags": []}
+{"id": "finqa_train_5380", "subset": "FinQA", "score": 25, "value": 69.38, "flags": ["missing figure", "scale unconfirmed", "unsupported input or constant"]}
+{"id": "finqa_dev_878", "subset": "FinQA", "score": 25, "value": 45.57132718239886, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_306", "subset": "ConvFinQA", "score": 100, "value": 1.08, "flags": []}
+{"id": "finqa_train_1535", "subset": "FinQA", "score": 0, "value": 34500.0, "flags": ["row label unconfirmed"]}
+{"id": "convfinqa_3294", "subset": "ConvFinQA", "score": 100, "value": 31.0, "flags": []}
+{"id": "convfinqa_3424", "subset": "ConvFinQA", "score": 100, "value": 1063.0, "flags": []}
+{"id": "convfinqa_2715", "subset": "ConvFinQA", "score": 100, "value": 48259.0, "flags": []}
+{"id": "tatqa_train_2029", "subset": "TAT-DQA", "score": 100, "value": 55641885.0, "flags": []}
+{"id": "tatqa_train_5446", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "convfinqa_2849", "subset": "ConvFinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "convfinqa_2906", "subset": "ConvFinQA", "score": 100, "value": 105.0, "flags": []}
+{"id": "tatqa_dev_11253", "subset": "TAT-DQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "convfinqa_821", "subset": "ConvFinQA", "score": 100, "value": 923.0, "flags": []}
+{"id": "tatqa_train_7572", "subset": "TAT-DQA", "score": 100, "value": -1.0, "flags": []}
+{"id": "finqa_dev_592", "subset": "FinQA", "score": 0, "value": null, "flags": ["no numeric result"]}
+{"id": "tatqa_train_852", "subset": "TAT-DQA", "score": 100, "value": 25282320.0, "flags": []}
+{"id": "convfinqa_188", "subset": "ConvFinQA", "score": 100, "value": 45.45, "flags": []}
+{"id": "tatqa_train_1275", "subset": "TAT-DQA", "score": 100, "value": -19.0, "flags": []}
+{"id": "finqa_train_3099", "subset": "FinQA", "score": 25, "value": 4.487510339901517, "flags": ["ambiguous figure", "sign mismatch"]}
+{"id": "convfinqa_75", "subset": "ConvFinQA", "score": 0, "value": 1353003.0, "flags": ["ambiguous figure", "period unconfirmed", "row label unconfirmed", "scale mismatch", "year column mismatch"]}
+{"id": "finqa_train_683", "subset": "FinQA", "score": 0, "value": -2.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_119", "subset": "FinQA", "score": 25, "value": 26.689189189189193, "flags": ["row label unconfirmed"]}
+{"id": "tatqa_train_8957", "subset": "TAT-DQA", "score": 100, "value": 5.2954997288993315, "flags": []}
+{"id": "finqa_train_4911", "subset": "FinQA", "score": 100, "value": 11.550632911392396, "flags": []}
+{"id": "finqa_train_3686", "subset": "FinQA", "score": 100, "value": 67.59512537217495, "flags": []}
+{"id": "tatqa_dev_10863", "subset": "TAT-DQA", "score": 50, "value": -48207.0, "flags": ["source scale missing"]}
+{"id": "convfinqa_2807", "subset": "ConvFinQA", "score": 100, "value": 8.6, "flags": []}
+{"id": "finqa_train_4860", "subset": "FinQA", "score": 25, "value": 29.8125, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "tatqa_train_8122", "subset": "TAT-DQA", "score": 100, "value": 12.510400121019591, "flags": []}
+{"id": "convfinqa_529", "subset": "ConvFinQA", "score": 25, "value": 395.0, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_2950", "subset": "FinQA", "score": 25, "value": true, "flags": ["ambiguous figure", "period unconfirmed"]}
+{"id": "convfinqa_686", "subset": "ConvFinQA", "score": 100, "value": 40.60431166185707, "flags": []}
+{"id": "convfinqa_976", "subset": "ConvFinQA", "score": 100, "value": 81.69168917645581, "flags": []}
+{"id": "tatqa_train_4892", "subset": "TAT-DQA", "score": 100, "value": 132.3, "flags": []}
+{"id": "convfinqa_2452", "subset": "ConvFinQA", "score": 100, "value": 762.0, "flags": []}
+{"id": "convfinqa_2535", "subset": "ConvFinQA", "score": 0, "value": 186.0, "flags": ["period unconfirmed"]}
+{"id": "tatqa_train_5423", "subset": "TAT-DQA", "score": 0, "value": 1, "flags": ["ambiguous figure", "unsupported input or constant"]}
+{"id": "tatqa_dev_10429", "subset": "TAT-DQA", "score": 100, "value": 19.08501194947081, "flags": []}
+{"id": "convfinqa_1130", "subset": "ConvFinQA", "score": 100, "value": 279.0, "flags": []}
+{"id": "finqa_train_1813", "subset": "FinQA", "score": 0, "value": 84.07960199004975, "flags": ["period unconfirmed"]}
+{"id": "convfinqa_2249", "subset": "ConvFinQA", "score": 100, "value": 101.0, "flags": []}
+{"id": "tatqa_train_3000", "subset": "TAT-DQA", "score": 0, "value": 221.0, "flags": ["period unconfirmed", "source scale missing"]}
+{"id": "tatqa_train_1030", "subset": "TAT-DQA", "score": 0, "value": 0.0, "flags": ["ambiguous figure", "source scale missing"]}
+{"id": "tatqa_train_1124", "subset": "TAT-DQA", "score": 50, "value": 16.299999999999997, "flags": ["source scale missing"]}
+{"id": "tatqa_train_5565", "subset": "TAT-DQA", "score": 100, "value": 2.1, "flags": []}
+{"id": "tatqa_train_4983", "subset": "TAT-DQA", "score": 100, "value": -97.5, "flags": []}
+{"id": "convfinqa_1050", "subset": "ConvFinQA", "score": 100, "value": 10.3, "flags": []}
+{"id": "finqa_train_4038", "subset": "FinQA", "score": 0, "value": 4.400000000000006, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_6624", "subset": "TAT-DQA", "score": 50, "value": 10344.9, "flags": ["source scale missing"]}
+{"id": "convfinqa_2760", "subset": "ConvFinQA", "score": 100, "value": 0.6, "flags": []}
+{"id": "finqa_train_4538", "subset": "FinQA", "score": 100, "value": 84.2796825572039, "flags": []}
+{"id": "tatqa_train_6744", "subset": "TAT-DQA", "score": 50, "value": 1.6, "flags": ["source scale missing"]}
+{"id": "finqa_dev_523", "subset": "FinQA", "score": 100, "value": 10.57312252964427, "flags": []}
+{"id": "finqa_train_5676", "subset": "FinQA", "score": 17, "value": 4.1, "flags": ["ambiguous figure"]}
+{"id": "finqa_train_5560", "subset": "FinQA", "score": 25, "value": 9.375000000000004, "flags": ["sign mismatch"]}
+{"id": "convfinqa_452", "subset": "ConvFinQA", "score": 25, "value": 155.0, "flags": ["year column mismatch"]}
+{"id": "finqa_train_3159", "subset": "FinQA", "score": 0, "value": 2.7757459095283923, "flags": ["ambiguous figure"]}
+{"id": "convfinqa_501", "subset": "ConvFinQA", "score": 0, "value": 2500.0, "flags": ["ambiguous figure", "row label unconfirmed"]}
+{"id": "convfinqa_1409", "subset": "ConvFinQA", "score": 0, "value": 43.9, "flags": ["ambiguous figure", "source scale missing", "year column mismatch"]}
+{"id": "finqa_train_1226", "subset": "FinQA", "score": 100, "value": 50.0, "flags": []}
+{"id": "tatqa_train_1082", "subset": "TAT-DQA", "score": 50, "value": 23.75, "flags": ["unsupported input or constant"]}
+{"id": "convfinqa_2228", "subset": "ConvFinQA", "score": 100, "value": 8.4, "flags": []}
+{"id": "finqa_train_546", "subset": "FinQA", "score": 25, "value": 9.5, "flags": ["ambiguous figure"]}
+{"id": "tatqa_train_4638", "subset": "TAT-DQA", "score": 100, "value": 767.0, "flags": []}
+{"id": "convfinqa_1828", "subset": "ConvFinQA", "score": 100, "value": 82.60000000000014, "flags": []}
+{"id": "tatqa_train_2241", "subset": "TAT-DQA", "score": 0, "value": 86.33614525004242, "flags": ["ambiguous figure", "period unconfirmed", "sign mismatch"]}
+{"id": "finqa_train_3075", "subset": "FinQA", "score": 0, "value": 0.3333333333333333, "flags": ["ambiguous figure", "year column mismatch"]}
+{"id": "tatqa_train_6494", "subset": "TAT-DQA", "score": 100, "value": 959.5, "flags": []}
+{"id": "finqa_train_5052", "subset": "FinQA", "score": 100, "value": -8.2, "flags": []}
+{"id": "tatqa_dev_11187", "subset": "TAT-DQA", "score": 50, "value": 1344.0, "flags": ["source scale missing"]}
+{"id": "finqa_train_5230", "subset": "FinQA", "score": 17, "value": 1.0, "flags": ["ambiguous figure", "row label unconfirmed"]}

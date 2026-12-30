@@ -1,0 +1,27 @@
+{
+  "FinQA": {
+    "train": 6251,
+    "development_pool": 7134,
+    "fit_half": 3677,
+    "dev": 883,
+    "test": 1147,
+    "test_matches": 880,
+    "fit_test_filename_overlap": 0
+  },
+  "ConvFinQA": {
+    "train": 3037,
+    "development_pool": 3458,
+    "fit_half": 1800,
+    "dev": 421,
+    "fit_test_filename_overlap": 0
+  },
+  "TAT-DQA": {
+    "train": 9063,
+    "development_pool": 10205,
+    "fit_half": 5175,
+    "dev": 1142,
+    "test": 1144,
+    "test_matches": 964,
+    "fit_test_filename_overlap": 0
+  }
+}
